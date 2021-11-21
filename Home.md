@@ -26,8 +26,8 @@ Feel free to help !
 
 
 ### New features
-- campfire : configure the bot to ask him to do tasks in campfire (heroes coins/equipements reward)
-- encounter : prioritize 
+- campfire : configure the bot to do tasks in campfire (heroes coins/equipements reward)
+- encounter : prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)
 - encounter : avoid "legendary" battle because, most of the time, the bot will lost some heroes
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
 - battle : detect & attack taunt
