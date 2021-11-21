@@ -15,6 +15,12 @@ Why ? I don't have time to test it and I think, for user it's easier to create a
 * tests (start bot with hearthstone and fill issues),
 * code
 
+## What I won't support
+* PvP
+
+Why ? Because it's just a bot to help you levelup your heroes/mercenaries, that's all.
+I won't work on somethings to beat other (real) players.
+
 Feel free to help !
 
 ## What I'd like to implement (Bug / Feature / Improvement)
