@@ -6,8 +6,8 @@
 * Travel point : The Barrens & Felwood (Normal & Heroic)
 
 ## What I stopped to support
-* group creation
-* Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. So this feature take time to maintain and bring too few to user.
+* groups creation
+Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. So this feature take time to maintain and bring too few to user.
 
 ## Any help is welcome and needed. There is a lot of things to do :
 * screenshots (every body can do it),
