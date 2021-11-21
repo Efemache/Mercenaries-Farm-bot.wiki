@@ -1,5 +1,10 @@
 # Welcome to the wiki!
 
+## New bot/code
+The branch for new code is here :
+https://github.com/Efemache/Mercenaries-Hearthstone-game-bot/tree/improve2
+(don't use "main" or "ForDeveloment" which are mirror of another repo)
+
 ## The bot is not ready for intensive use but it works with limited support
 * 1920x1080 (if you have another resolution, check the next bullet point)
 * fullscreen and window (so your pc resolution can be 2560 or 3840, and you can start Hearthstone in a window with 1920x1080 resolution)
