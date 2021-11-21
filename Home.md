@@ -10,7 +10,7 @@
 ## What I stopped to support
 * groups creation
 
-Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. So this feature take time to maintain and bring too few to user.
+Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. This feature takes time to maintain and bring no added value to users.
 
 ## Any help is welcome and needed. There is a lot of things to do :
 * screenshots (every body can do it),
@@ -38,7 +38,7 @@ I won't work on somethings to beat other (real) players.
 ### New features
 - campfire : configure the bot to do tasks in campfire (heroes coins/equipements reward)
 - encounter : prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)
-- encounter : avoid "legendary" battle because, most of the time, the bot will lost some heroes
+- encounter : avoid "legendary" battle because, most of the time, the bot will lose some heroes
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
 - battle : detect & attack taunt
 - battle : detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)
