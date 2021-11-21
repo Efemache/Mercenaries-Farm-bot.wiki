@@ -1,24 +1,24 @@
-====Welcome to the wiki!====
+# Welcome to the wiki!
 
-The bot is not ready for intensive use but it works with limited support :
+## The bot is not ready for intensive use but it works with limited support :
 * 1920x1080
 * Language : only English (because there is some screenshots with Hearhtstone English text)
 * Travel point : The Barrens & Felwood (Normal & Heroic)
 
-What I stopped to support : 
+## What I stopped to support : 
 * group creation
 * Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. So this feature take time to maintain and bring too few to user.
 
 
-What I'd like to implement (Bug / Feature / Improvement) : 
+## What I'd like to implement (Bug / Feature / Improvement) : 
 
-[ Bugs to solve ]
+### Bugs to solve
 - encounter : there is some bugs
 - encounter : wait when a completed task is shown or the bot get stuck (sometimes)
 - battle : there is some bugs when trying to find an enemy so the bot doesn't attack
 
 
-[ New features ]
+### New features
 - campfire : configure the bot to ask him to do tasks in campfire (heroes coins/equipements reward)
 - encounter : prioritize 
 - encounter : avoid "legendary" battle because, most of the time, the bot will lost some heroes
@@ -33,7 +33,7 @@ What I'd like to implement (Bug / Feature / Improvement) :
 - version : alert user if a new Hearthstone version exists and we're not sure the bot will work with
 
 
-[ Improvement ]
+### Improvement
 - encounter : try to find a battle ("Play" button) after each click on the map
 - code : continue to make the code easier to read and add comments. A lot of cleanup necessary in find_ellements(), abilicks(), rand(), battlefind(), battle() ...
 - group ( * ) : stop to use "page" configuration in settings.ini => only need to check the UI to detect if the page is for Protector, Fighter or Caster (* low priority)
