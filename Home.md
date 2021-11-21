@@ -7,6 +7,7 @@
 
 ## What I stopped to support
 * groups creation
+
 Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. So this feature take time to maintain and bring too few to user.
 
 ## Any help is welcome and needed. There is a lot of things to do :
