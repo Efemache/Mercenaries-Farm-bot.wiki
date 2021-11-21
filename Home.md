@@ -2,7 +2,9 @@
 
 ## New bot/code
 The branch for new code is here :
+
 https://github.com/Efemache/Mercenaries-Hearthstone-game-bot/tree/improve2
+
 (don't use "main" or "ForDeveloment" which are mirror of another repo)
 
 ## The bot is not ready for intensive use but it works with limited support
