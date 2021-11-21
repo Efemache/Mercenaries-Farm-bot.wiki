@@ -34,6 +34,9 @@ Feel free to help !
 - battle : detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)
 - battle : better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code)
 - battle : better AI
+- gui : 
+    - stop/start/pause the bot
+    - configure the bot (lang, resolution, travel point and level supported selection, ...)
 - support : multi-language support (only need to load image in memory, add a "LANG=" in settings, and load image from "/files/<LANG>/....png" if it exists or "files/all/...png" if it don't) (better to use a lot of images without text)
 - support : multi-resolution. Potentially possible in memory to resize images (to avoid images in 3 resolutions)
 - version : alert user if a new bot version exists
