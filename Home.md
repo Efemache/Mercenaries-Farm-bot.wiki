@@ -1,7 +1,9 @@
 # Welcome to the wiki!
 
 ## The bot is not ready for intensive use but it works with limited support
-* 1920x1080
+* 1920x1080 (if you have another resolution, check the next bullet point)
+* fullscreen and window (so your pc resolution can be 2560 or 3840, and you can start Hearthstone in a window with 1920x1080 resolution)
+* Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text)
 * Travel point : The Barrens & Felwood (Normal & Heroic)
 
