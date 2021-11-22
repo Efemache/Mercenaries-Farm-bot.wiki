@@ -61,7 +61,7 @@ I won't work on somethings to beat other (real) players.
 
 
 ### Improvement
-- encounter : try to find a battle ("Play" button) after each click on the map
-- code : continue to make the code easier to read and add comments. A lot of cleanup necessary in find_ellements(), abilicks(), rand(), battlefind(), battle() ...
+- encounter : ~~try to find a battle ("Play" button) after each click on the map~~ ✓
+- code : continue to make the code easier to read and add comments. A lot of cleanup necessary in find_ellements(), abilicks(), rand(), battlefind(), battle(), ...
 - group ( * ) : stop to use "page" configuration in settings.ini => only need to check the UI to detect if the page is for Protector, Fighter or Caster (* low priority)
 
