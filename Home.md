@@ -1,13 +1,12 @@
 # Welcome to the wiki!
 
 ## New bot/code
-The branch for new code is here :
+Branch "main" to use daily
 
-https://github.com/Efemache/Mercenaries-Hearthstone-game-bot/tree/improve2
+Branch "Dev" to tests some bugfix, new features, ...
 
-(don't use "main" or "ForDeveloment" which are mirror of another repo)
 
-## The bot is not ready for intensive use but it works with limited support
+## The bot is not ready for every pc but it works with limited support
 * 1920x1080 (if you have another resolution, check the next bullet point)
 * fullscreen and window (so your pc resolution can be 2560 or 3840, and you can start Hearthstone in a window with 1920x1080 resolution)
 * Linux and Windows (but I only can test on Linux)
@@ -17,7 +16,7 @@ https://github.com/Efemache/Mercenaries-Hearthstone-game-bot/tree/improve2
 ## What I stopped to support
 * groups creation
 
-Why ? I don't have time to test it and I think, for user it's easier to create a group in Hearthstone than modify a setting.ini to put some heroes number. This feature takes time to maintain and bring no added value to users.
+Why ? I don't have time to test it and I think it's easier for users to create a group in Hearthstone than to modify a setting.ini to put some heroes number AND this feature takes time to maintain ... so require time for no added value (to users).
 
 ## Any help is welcome and needed. There is a lot of things to do :
 * screenshots (every body can do it),
