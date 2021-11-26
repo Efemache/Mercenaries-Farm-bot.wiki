@@ -1,4 +1,6 @@
 # Welcome to the wiki!
+## News
+Information on new features [here](wiki/News)
 
 ## New bot/code
 Branch "main" to use daily
