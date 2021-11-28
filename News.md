@@ -1,6 +1,17 @@
 # News & Changes
 
-## Last version 
+## What I'm working on ?
+* find and fix bugs because I need clean code to go further
+* alpha images, necessary step to support :
+    * multi-language (avoid to retake all screenshots/images)
+    * "task completed" image detection after a battle
+* ~~a tool to help people find the threshold for images matches (screenshot vs objectImages)~~ ✓
+* a little trick to win more EXP in battle
+* set "threshold" by image and outside the main.py (so everybody can touch it if necessary)
+* better "lost" detection to go back to levels (if you win coins after a loose, the bot wait)
+
+
+## Last "main" version 
 
 * new image pushed (missing from the previous commit)
 * the bot detects following screen to start at any point :
