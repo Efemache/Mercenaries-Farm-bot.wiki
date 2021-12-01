@@ -10,8 +10,11 @@
 * set "threshold" by image and outside the main.py (so everybody can touch it if necessary) [in progress]
 * better "lost" detection to go back to levels (if you win coins after a loose, the bot wait)
 
+## last "main" version 
 
-## Last "main" version 
+01/12/2021 : update to support Hearthstone 22.0 patch
+
+## previous "main" version 
 
 * new image pushed (missing from the previous commit)
 * the bot detects following screen to start at any point :
