@@ -1,53 +1,67 @@
+# Mercenaries supported
+
+## Info
+The bot can recognize mercenaries only if you write the n° in 'settings.ini'
+
+For best support, you need to use only hero1_Number, hero2_Number, hero3_Number (for the others : "auto") and use one mercenaries for each color : 
+1 red, 1 green and 1 blue
+Why ?
+The bot will find a red mercenaries and assume it's the one you used in your settings.ini
+If you put 2 red, it won't find which one is it.
+
+It's not a problem since the bot, when doesn't find a mercenaries, use the first attack.
+
+## Support
 |n°           | mercenaries         |  color | support (branch)   |
 |:-----------:|:-------------------:|:------:|:-----------:|
-|1|Cariel Roame|Red| main |
-|2|Tyrande|Green| main |
-|3|Milhous Manashtorm|Blue| |
+|1|Cariel Roame|Red| ✓ (main) |
+|2|Tyrande|Green| ✓ (main) |
+|3|Milhous Manashtorm|Blue| ✓ (main) |
 |4|Cairne Bloodhoof|Red| |
 |5|Cornelius Roame|Red| |
 |6|Grommash Hellscream|Red| |
 |7|Gruul|Red| |
 |8|King Mukla|Red| |
-|9|Kurtrus Ashfallen|Red| |
-|10|Mannoroth|Red| |
+|9|Kurtrus Ashfallen|Red| ✓ (dev) |
+|10|Mannoroth|Red| ✓ (dev) |
 |11|Ragnaros|Red| |
 |12|The lich King|Red| |
 |13|Thrall|Red| |
 |14|Varian Wrynn|Red| |
 |15|Blademaster Samuro|Green| |
 |16|Diablo|Green| |
-|17|King Krush|Green| |
-|18|Lady Anacondra|Green| |
+|17|King Krush|Green| ✓ (dev) |
+|18|Lady Anacondra|Green| ✓ (dev) |
 |19|Mutanus|Green| |
 |20|Old Murk-Eye|Green| |
-|21|Rathorian|Green| |
+|21|Rathorian|Green| ✓ (dev) |
 |22|Rexxar|Green| |
 |23|Rokara|Green| |
 |24|Saurfang|Green| |
 |25|Scabbs Cutterbutter|Green| |
-|26|Tavish Stormpike|Green| |
+|26|Tavish Stormpike|Green| ✓ (dev) |
 |27|Tirion Fordring|Green| |
-|28|War Master Voone|Green| |
+|28|War Master Voone|Green| ✓ (dev) |
 |29|Antonidas|Blue| |
 |30|Baron Geddon|Blue| |
 |31|Blink Fox|Blue| |
-|32|Brightwing|Blue| |
-|33|Bru'Kan|Blue| |
+|32|Brightwing|Blue| ✓ (dev) |
+|33|Bru'Kan|Blue| ✓ (dev) |
 |34|Guff Runetotem|Blue| |
 |35|Jaina Proudmoore|Blue| |
 |36|Millhouse Manastorm|Blue| |
 |37|Morgl the Oracle|Blue| |
-|38|Natalie Seline|Blue| |
+|38|Natalie Seline|Blue| ✓ (dev) |
 |39|Prophet Velen|Blue| |
-|40|Tamsin Roame|Blue| |
+|40|Tamsin Roame|Blue| ✓ (dev) |
 |41|Varden Dawngrasp|Blue| |
-|42|Vol'jin|Blue| |
+|42|Vol'jin|Blue| ✓ (dev) |
 |43|Xyrella|Blue| |
-|44|Gul'dan|Blue| |
+|44|Gul'dan|Blue| ✓ (dev) |
 |45|Alexstrasza|Red| |
 |46|Lord Jaraxxus|Red| |
 |47|Malfurion Stormrage|Red| |
-|48|Mr Smite|Red| |
+|48|Mr Smite|Red| ✓ (dev) |
 |49|Sneed|Red| |
 |50|Trigore The Lasher|Red| |
 |51|Vanessa VanCleef|Red| |
