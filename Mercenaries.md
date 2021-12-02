@@ -1,6 +1,4 @@
-# Mercenaries
-
-## Info
+# Info
 The bot can recognize mercenaries only if you write the n° in 'settings.ini'
 
 For best support, you need to use only hero1_Number, hero2_Number, hero3_Number (for the others : "auto") and use one mercenaries for each color : 
@@ -16,7 +14,7 @@ If you put 2 red, it won't find which one is it.
 
 It's not a problem since the bot, when doesn't find a mercenaries, use the first attack.
 
-## List
+# List
 |n°           | mercenaries         |  color | support (branch)   |
 |:-----------:|:-------------------:|:------:|:-----------:|
 |1|Cariel Roame|Red| ✓ (main) |
