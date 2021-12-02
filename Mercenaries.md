@@ -9,6 +9,7 @@ For best support, you need to use only hero1_Number, hero2_Number, hero3_Number 
 Why ?
 
 The bot will find a red mercenaries and assume it's the one you used in your settings.ini
+
 If you put 2 red, it won't find which one is it.
 
 
