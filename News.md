@@ -13,6 +13,7 @@
 ## last "main" version 
 
 02/12/2021 : new version ([0.3.0](https://github.com/Efemache/Mercenaries-Farm-bot/pull/17)) with lot of improvements
+
 01/12/2021 : update to support Hearthstone 22.0 patch
 
 ## previous "main" version 
