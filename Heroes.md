@@ -50,12 +50,12 @@
 |48|Mr Smite|Red| |
 |49|Sneed|Red| |
 |50|Trigore The Lasher|Red| |
-|51|Vanessa VanCleef| |
+|51|Vanessa VanCleef|Red| |
 |52|Edwin Defias Kingpin|Green| |
 |53|Eudora|Green| |
 |54|Illidan Stormrage|Green| |
 |55|Sylvanas|Green| |
-|56|Valeera Sanguinar| |
+|56|Valeera Sanguinar|Green| |
 |57|Anduin Wrynn|Blue| |
 |58|Cookie the Cook|Blue| |
 |59|Sky Admiral Rogers|Blue| |
