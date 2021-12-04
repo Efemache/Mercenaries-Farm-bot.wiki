@@ -1,4 +1,4 @@
-# Welcome to the wiki!
+# Welcome to -= Hearthstone Mercenaries Farm bot =- Wiki
 ## News
 Information on new features [here](wiki/News)
 
