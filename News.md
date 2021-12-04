@@ -8,7 +8,7 @@
 * ~~a tool to help people find the threshold for images matches (screenshot vs objectImages)~~ ✓
 * ~~a little trick to win more EXP in battle~~ ✓ 2021/11/30 (WaitForEXP in settings.ini)
 * set "threshold" by image and outside the main.py (so everybody can touch it if necessary) [in progress]
-* better "lost" detection to go back to levels (if you win coins after a loose, the bot wait)
+* ~~better "lost" detection to go back to levels (if you win coins after a loose, the bot wait)~~ ✓ 2021/12/04
 
 ## last "main" version 
 
