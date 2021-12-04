@@ -20,7 +20,7 @@ Branch "Dev" to tests some bugfix, new features, ...
 
 Why ? I don't have time to test it and I think it's easier for users to create a group in Hearthstone than to modify a setting.ini to put some heroes number AND this feature takes time to maintain ... so require time for no added value (to users).
 
-## Any help is welcome and needed. There is a lot of things to do :
+## Any help is welcome and needed. There is a lot of things to do
 * screenshots (every body can do it),
 * tests (start bot with hearthstone and fill issues),
 * code
@@ -55,7 +55,7 @@ I won't work on somethings to beat other (real) players.
 - gui : 
     - stop/start/pause the bot
     - configure the bot (lang, resolution, travel point and level supported selection, ...)
-- support : multi-language support (only need to load image in memory, add a "LANG=" in settings, and load image from "/files/<LANG>/....png" if it exists or "files/all/...png" if it don't) (better to use a lot of images without text)
+- support : multi-language support (only need to load image in memory, add a "LANG=" in settings, and load image from "/files/LANG/....png" if it exists or "files/all/...png" if it don't) (better to use a lot of images without text)
 - support : multi-resolution. Potentially possible in memory to resize images (to avoid images in 3 resolutions)
 - version : alert user if a new bot version exists
 - version : alert user if a new Hearthstone version exists and we're not sure the bot will work with
