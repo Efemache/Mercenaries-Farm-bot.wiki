@@ -50,7 +50,7 @@ It's not a problem since the bot, when doesn't find a mercenaries, use the first
 |30|Baron Geddon|Blue| |
 |31|Blink Fox|Blue| |
 |32|Brightwing|Blue| ✓ (main) |
-|33|Bru'Kan|Blue| ✓ (dev) |
+|33|Bru'Kan|Blue| ✓ (main) |
 |34|Guff Runetotem|Blue| |
 |35|Jaina Proudmoore|Blue| |
 |36|Millhouse Manastorm|Blue| |
