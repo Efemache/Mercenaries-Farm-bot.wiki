@@ -10,10 +10,10 @@ Branch "Dev" to tests some bugfix, new features, ...
 
 ## The bot is not ready for every pc but it works with limited support
 * 1920x1080 (if you have another resolution, check the next bullet point)
-* fullscreen and windowed mode (so your pc resolution can be 2560 or 3840, and you can start Hearthstone in a window with 1920x1080 resolution)
+* windowed mode (you need a 1920x1080 screen and HS in windowed mode (with 1920x1080 resolution selected)) => needed because of screenshot (I need smebody to take need screenshots in 1920x1080 so it can work for 1920 screen in fullscreen and in windowed mode for other resolution) 
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text)
-* Travel point : The Barrens & Felwood (Normal & Heroic)
+* Travel point : The Barrens, Felwood & Winterfall (Normal & Heroic)
 
 ## What I stopped to support
 * groups creation
@@ -40,7 +40,7 @@ I won't work on somethings to beat other (real) players.
 ### Bugs to solve
 - encounter : there is some bugs
 - encounter : wait when a completed task is shown or the bot get stuck (sometimes)
-- battle : there is some bugs when trying to find an enemy so the bot doesn't attack
+- battle : ~~there is some bugs when trying to find an enemy so the bot doesn't attack~~ ✓
 
 
 ### New features
@@ -49,8 +49,8 @@ I won't work on somethings to beat other (real) players.
 - encounter : avoid "legendary" battle because, most of the time, the bot will lose some heroes
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
 - battle : detect & attack taunt
-- battle : detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)
-- battle : better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code)
+- battle : ~~detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it) ~~ ✓
+- battle : ~~better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code) ~~ ✓
 - battle : better AI
 - gui : 
     - stop/start/pause the bot
@@ -63,6 +63,6 @@ I won't work on somethings to beat other (real) players.
 
 ### Improvement
 - encounter : ~~try to find a battle ("Play" button) after each click on the map~~ ✓
-- code : continue to make the code easier to read and add comments. A lot of cleanup necessary in find_ellements(), abilicks(), rand(), battlefind(), battle(), ...
+- code : ~~continue to make the code easier to read and add comments. A lot of cleanup necessary in find_ellements(), abilicks(), rand(), battlefind(), battle(), ... ~~ ✓
 - group ( * ) : stop to use "page" configuration in settings.ini => only need to check the UI to detect if the page is for Protector, Fighter or Caster (* low priority)
 
