@@ -49,8 +49,8 @@ I won't work on somethings to beat other (real) players.
 - encounter : avoid "legendary" battle because, most of the time, the bot will lose some heroes
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
 - battle : detect & attack taunt
-- battle : ~~detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it) ~~ ✓
-- battle : ~~better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code) ~~ ✓
+- battle : ~~detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)~~ ✓
+- battle : ~~better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code)~~ ✓
 - battle : better AI
 - gui : 
     - stop/start/pause the bot
