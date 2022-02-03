@@ -2,12 +2,11 @@
 
 ## What I'm working on ?
 * find and fix bugs because I need clean code to go further
-* ~~alpha images, necessary step to support :~~ ✓ 2021/11/30
-    * multi-language (avoid to retake all screenshots/images)
-    * "task completed" image detection after a battle
+* multi-language (avoid to retake all screenshots/images) [in progress]
+* "task completed" image detection after a battle
 * ~~a tool to help people find the threshold for images matches (screenshot vs objectImages)~~ ✓
 * ~~a little trick to win more EXP in battle~~ ✓ 2021/11/30 (WaitForEXP in settings.ini)
-* set "threshold" by image and outside the main.py (so everybody can touch it if necessary) [in progress]
+* ~~set "threshold" by image and outside the main.py (so everybody can touch it if necessary)~~ ✓
 * ~~better "lost" detection to go back to levels (if you win coins after a loose, the bot wait)~~ ✓ 2021/12/04
 
 ## last "main" version 
