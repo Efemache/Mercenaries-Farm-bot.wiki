@@ -9,10 +9,10 @@ Branch "Dev" to tests some bugfix, new features, ...
 
 
 ## The bot is not ready for every pc but it works with limited support
-* 1920x1080 (if you have another resolution, check the next bullet point)
-* windowed mode (you need a 1920x1080 screen and HS in windowed mode (with 1920x1080 resolution selected)) => needed because of screenshot (I need smebody to take need screenshots in 1920x1080 so it can work for 1920 screen in fullscreen and in windowed mode for other resolution) 
+* 1920x1080 screen resolution with HS in windowed mode
+* I need somebody to take neew screenshots in real 1920x1080 so it can work for 1920 screen in fullscreen and in windowed mode (I don't have time to do it myself because I already have a lot to do with the code) 
 * Linux and Windows (but I only can test on Linux)
-* Language : only English (because there is some screenshots with Hearhtstone English text)
+* Language : only English (because there is some screenshots with Hearhtstone English text but I'm working on a new version to support multi-languages)
 * Travel point : The Barrens, Felwood & Winterfall (Normal & Heroic)
 
 ## What I stopped to support
@@ -31,25 +31,25 @@ Feel free to help !
 ## What I won't support
 * PvP
 
-Why ? Because it's just a bot to help you levelup your heroes/mercenaries, that's all.
-I won't work on somethings to beat other (real) players.
+Why ? Because it's just a bot to help you levelup your mercenaries and win coins, that's all.
+I won't work on something to beat other (real) players.
 
 
 ## What I'd like to implement (Bug / Feature / Improvement)
 
 ### Bugs to solve
-- encounter : there is some bugs
+- encounter : ~~there is some bugs~~ there is one last bug when you met Mysterious Stranger just before the boss
 - encounter : wait when a completed task is shown or the bot get stuck (sometimes)
 - battle : ~~there is some bugs when trying to find an enemy so the bot doesn't attack~~ ✓
 
 
 ### New features
 - campfire : configure the bot to do tasks in campfire (heroes coins/equipements reward)
-- encounter : prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)
-- encounter : avoid "legendary" battle because, most of the time, the bot will lose some heroes
+- encounter : ~~prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)~~ ✓
+- encounter : avoid "legendary" battle because, most of the time, the bot will lose some mercenaries
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
 - battle : detect & attack taunt
-- battle : ~~detect Heroes (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)~~ ✓
+- battle : ~~detect Mercenaries on board (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)~~ ✓
 - battle : ~~better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code)~~ ✓
 - battle : better AI
 - gui : 
