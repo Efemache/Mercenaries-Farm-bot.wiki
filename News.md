@@ -15,15 +15,13 @@
 
 01/12/2021 : update to support Hearthstone 22.0 patch
 
-## previous "main" version 
+## "dev" branch version
 
-* new image pushed (missing from the previous commit)
-* the bot detects following screen to start at any point :
-    * Hearthstone game menu (with 'Hearthstone', 'Mercenaries', ...)
-    * Mercenaries menu
-    * Travel point (to select "The Barrens", etc...)
-    * Level selection 
-    * Mercenaries group selection
-    * On the road / Encounter, if the "Play" button is available (didn't try with others buttons like "Visit", "Pick Up", ...).
-
-The bot can't resume a battle, but I would like it to be able to, so maybe in a next release.
+* the bot works with Hearthstone 22.4 patch
+* new mercenaries added in conf files (Xuen, Niuzao and Yu'lon) / previous mercenaries was allready present in a previous update (22.4 patch was already working)
+* new feature : in settings.ini you can use "quitBeforeBossFight" to retire from a bounty just before the boss battle. It will give a consolation rewards of random coins instead of the preset ones for a specific adventure (that you eventually already have)
+* new feature : neutral minion can attack if there are in conf/combo.ini (line Void Consumer or Water Elemental). If you have one who doesn't attack, you only have to add it in this file
+* bot can get out from a level selection if it doesn't detect the level it's looking for (even if there is several pages)
+* Blackrock Mountain (in Normal mode) support added
+* can configure attacks for each mercenary (in conf/combo.ini)
+* [BUG] a bug exists with the bomb/spud (when it leave the side of your board) => mercs on your board are not well detected for one turn
