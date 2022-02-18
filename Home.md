@@ -1,6 +1,6 @@
 # Welcome to -= Hearthstone Mercenaries Farm bot =- Wiki
 ## News
-Information on new features [here](issues/14)
+Information on new features [here](https://github.com/Efemache/Mercenaries-Farm-bot/issues/14)
 
 ## New bot/code
 Branch "main" to use daily
