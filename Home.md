@@ -1,6 +1,6 @@
 # Welcome to -= Hearthstone Mercenaries Farm bot =- Wiki
 ## News
-Information on new features [here](wiki/News)
+Information on new features [here](issues/14)
 
 ## New bot/code
 Branch "main" to use daily -> For Hearthstone 22.4 patch, use the "dev" branch
@@ -38,13 +38,13 @@ I won't work on something to beat other (real) players.
 ## What I'd like to implement (Bug / Feature / Improvement)
 
 ### Bugs to solve
-- encounter : ~~there is some bugs~~ there is one last bug when you met Mysterious Stranger just before the boss
+- encounter : ~~there is some bugs~~ ~~there is one last bug when you met Mysterious Stranger just before the boss~~
 - encounter : wait when a completed task is shown or the bot get stuck (sometimes)
 - battle : ~~there is some bugs when trying to find an enemy so the bot doesn't attack~~ ✓
 
 
 ### New features
-- campfire : configure the bot to do tasks in campfire (heroes coins/equipements reward)
+- campfire : ~~configure the bot to do tasks in campfire (heroes coins/equipements reward)~~ ✓
 - encounter : ~~prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)~~ ✓
 - encounter : avoid "legendary" battle because, most of the time, the bot will lose some mercenaries
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
