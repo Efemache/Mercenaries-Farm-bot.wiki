@@ -17,6 +17,7 @@
 
 ## "dev" branch version
 
+18/02/2022 : 
 * the bot works with Hearthstone 22.4 patch
 * new mercenaries added in conf files (Xuen, Niuzao and Yu'lon) / previous mercenaries was allready present in a previous update (22.4 patch was already working)
 * new feature : in settings.ini you can use "quitBeforeBossFight" to retire from a bounty just before the boss battle. It will give a consolation rewards of random coins instead of the preset ones for a specific adventure (that you eventually already have)
