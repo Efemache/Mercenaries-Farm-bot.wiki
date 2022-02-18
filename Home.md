@@ -3,7 +3,7 @@
 Information on new features [here](wiki/News)
 
 ## New bot/code
-Branch "main" to use daily
+Branch "main" to use daily -> For Hearthstone 22.4 patch, use the "dev" branch
 
 Branch "Dev" to tests some bugfix, new features, ...
 
