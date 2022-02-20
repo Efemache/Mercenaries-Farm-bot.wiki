@@ -7,7 +7,7 @@ Monitor Resolution : 1920x1080 is the only resolution supported for now (with He
 
 bot_speed : you can change it but it won't change a lot since I stopped to use this after a lot of code rework
 
-MouseSpeed = you can change the mouse speed. Don't put a low value like 0
+MouseSpeed : you can change the mouse speed. Don't put a low value like 0
 
 location : use the name of the bounty
 
