@@ -13,7 +13,7 @@ Branch "Dev" to tests some bugfix, new features, ...
 * I need somebody to take neew screenshots in real 1920x1080 so it can work for 1920 screen in fullscreen and in windowed mode (I don't have time to do it myself because I already have a lot to do with the code) 
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text but I'm working on a new version to support multi-languages)
-* Travel point : The Barrens, Felwood & Winterfall (Normal & Heroic)
+* Travel point : The Barrens, Felwood & Winterfall (Normal & Heroic) + Blackrock (Normal)
 
 ## What I stopped to support
 * groups creation
@@ -39,7 +39,7 @@ I won't work on something to beat other (real) players.
 
 ### Bugs to solve
 - encounter : ~~there is some bugs~~ ~~there is one last bug when you met Mysterious Stranger just before the boss~~
-- encounter : wait when a completed task is shown or the bot get stuck (sometimes)
+- encounter : wait when a completed task is shown or (sometimes) the bot get stuck 
 - battle : ~~there is some bugs when trying to find an enemy so the bot doesn't attack~~ ✓
 
 
