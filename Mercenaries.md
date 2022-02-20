@@ -1,3 +1,3 @@
 # Info
-* Every Mercenary is supported since january 2022 in dev branch
+* Every Mercenary is supported since february 2022
 * Mercenaries from Hearthstone 22.4 patch are supported
