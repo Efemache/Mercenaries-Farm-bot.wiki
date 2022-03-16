@@ -17,9 +17,9 @@ level : put the level you want to start in the selected Bounty. When there is se
 
 WaitForEXP : the bot will wait "WaitForEXP" minutes during a battle. The battle will take longer (if not 0) and will give your more EXP for the Hearthstone reward track
 
-quitBeforeBossFight : True if you want to retire from the bounty just before the final boss (or False if you don't want). When you use the same level, there is a good chance that this bounty doesn't bring you coins that you will use (because your mercenaries are already maxed). So, instead, sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specifi mercenary.
+quitBeforeBossFight : "True" if you want to retire from the bounty just before the final boss (or False if you don't want). When you use the same level, there is a good chance that this bounty doesn't bring you coins that you will use (because your mercenaries are already maxed). So, instead, sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specifi mercenary.
 
 GameDir : (Mandatory) set your Hearthstone directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle
 
 
-heroesSet : Not used anymore
+stopAtStranger : "True" if you want the bot to stop when it find Mysterious Stranger letting you decide which task to pick
