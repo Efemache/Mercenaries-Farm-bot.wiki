@@ -22,4 +22,4 @@ quitBeforeBossFight : "True" if you want to retire from the bounty just before t
 GameDir : (Mandatory) set your Hearthstone directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle
 
 
-stopAtStranger : "True" if you want the bot to stop when it find Mysterious Stranger letting you decide which task to pick
+stopAtStranger : "True" if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick
