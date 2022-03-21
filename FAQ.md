@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 # Configuration 
 ## settings.ini
 "#" is used to disable a line. Delete "#" at the beginning of a line to enable the option.
