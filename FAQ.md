@@ -1,16 +1,53 @@
 # WORK IN PROGRESS
 
+# Configuration 
+## settings.ini
+"#" is used to disable a line. Delete "#" at the beginning of a line to enable the option.
+You need to have only one "location", "level", "mode", ...
+You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the information necessary to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
 
-# Installation 
-## test 1
 
-## test 2
+## conf/combo.ini
+This file is used to configure mercenaries' attacks.
+";" is used to disable a line. Delete ";" at the beginning of a line to enable the mercenary.
+Each battle round is seperated by a ','.
+"1" means "use the first ability"
+"2" means "use the second ability"
+"3" means "use the thir ability"
+"0" means "don't attack"
+At the end of the line, the bot will attack using first "round".
+For example : 
+```
+Deathwing=0,1,3
+;Leeroy Jenkins=3
+```
+Deathingwing won't attack on the first round, will use first ability on the second round, third ability on third round, won't attack on fourth round, etc...
 
 # Starting the bot
-## pip problem
+## error message "'pip' is not recognized as an internal or external command, operable program or batch file."
 
-## 
+During Python installation, you need to select "Add Python [...] to PATH" as you can see below.
+![Python Add PATH](https://user-images.githubusercontent.com/56414438/159332697-ed9249b2-ee82-442f-9c58-6bd72da4244f.png)
 
+
+## the bot don't click on menu "mercenary" (or on "Play" button or on bounty or level or ...)
+The bot uses image (in files/1920x1080/) to find where to click in Hearthstone window. The sizes of your screen need to be quite similar.
+If there is too much differences, the bot won't find where to click. That's why you need to have : 
+- a 1920 screen resolution
+- Hearthstone in a 1920 resolution
+- Hearthstone in windowed mode
+- let your taskbar visible
+
+It's related to the first person who took screenshots for the bot; he did it with a 1920 screen resolution but with HS in windowed mode, so it's not a true 1920x1080. You need to have a Hearthstone window size similar to screenshot size used for the bot.
 
 # During Battle
 ## My mercenaries don't attack
+Zone.log (Heartsthone log file) is probably not filled during battle.
+Add these lines in your log.config (C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone\log.config) : 
+```
+[Zone]
+LogLevel=1
+FilePrinting=true
+ConsolePrinting=false
+ScreenPrinting=false
+```
