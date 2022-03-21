@@ -31,7 +31,13 @@ For example :
 Deathwing=0,1,3
 ;Leeroy Jenkins=3
 ```
-Deathingwing won't attack on the first round, will use first ability on the second round, third ability on third round, won't attack on fourth round, etc...
+Deathingwing :  
+- won't attack on the first round
+- will use first ability on the second round
+- third ability on third round
+- won't attack on fourth round
+- etc...
+Leeroy is "disabled" (or "not configured") so the bot will use his first ability every time.
 
 # Starting the bot
 ## error message "'pip' is not recognized as an internal or external command, operable program or batch file."
