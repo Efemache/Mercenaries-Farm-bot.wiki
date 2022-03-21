@@ -7,8 +7,8 @@ You need to have only one "location", "level", "mode", ...
 You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the information necessary to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
 
 
-## conf/combo.ini
-This file is used to configure mercenaries' attacks.
+## how to configure mercenaries attacks (conf/combo.ini)
+conf/combo.ini file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).
 
 ";" is used to disable a line. Delete ";" at the beginning of a line to enable the mercenary.
 
@@ -64,3 +64,11 @@ FilePrinting=true
 ConsolePrinting=false
 ScreenPrinting=false
 ```
+
+# Dev 
+## How-to participate
+Fork the "dev" branch.
+
+It's better to tell me what you're going to do (so I don't push to much code if your doing a lot of modifications).
+
+Send me a pull request / merge resquest on "dev" branch
