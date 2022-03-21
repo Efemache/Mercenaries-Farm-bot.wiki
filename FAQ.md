@@ -22,7 +22,7 @@ Each battle round is seperated by a ','.
 
 "0" means "don't attack"
 
-At the end of the line, the bot will attack using first "round".
+At the end of the line, the bot will attack using "first round" attack and so on.
 
 
 For example : 
