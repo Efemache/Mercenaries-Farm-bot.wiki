@@ -4,7 +4,7 @@
 
 You need to have only one "location", "level", "mode", ...
 
-You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the information necessary to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
+You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the necessary information to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
 
 
 ## how to configure mercenaries attacks (conf/combo.ini)
