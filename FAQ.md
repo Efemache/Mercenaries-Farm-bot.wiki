@@ -37,6 +37,7 @@ Deathingwing :
 - third ability on third round
 - won't attack on fourth round
 - etc...
+
 Leeroy is "disabled" (or "not configured") so the bot will use his first ability every time.
 
 # Starting the bot
