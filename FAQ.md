@@ -76,6 +76,6 @@ ScreenPrinting=false
 ## How-to participate
 Fork the "dev" branch.
 
-It's better to tell me what you're going to do (so I don't push to much code if your doing a lot of modifications).
+It's better to tell me what you're going to do (so I don't push to much code, at first, if you're doing a lot of modifications).
 
-Send me a pull request / merge resquest on "dev" branch
+Send me a pull request / merge resquest on "dev" branch. After testing it and merging with eventually new code, I'll push it on "main" branch.
