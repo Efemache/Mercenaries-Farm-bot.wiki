@@ -31,7 +31,7 @@ For example :
 Deathwing=0,1,3
 ;Leeroy Jenkins=3
 ```
-Deathingwing :  
+Deathwing :  
 - won't attack on the first round
 - will use first ability on the second round
 - third ability on third round
