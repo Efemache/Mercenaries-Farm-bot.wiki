@@ -18,11 +18,11 @@ Each battle round is seperated by a ','.
 
 "2" means "use the second ability"
 
-"3" means "use the thir ability"
+"3" means "use the third ability"
 
 "0" means "don't attack"
 
-At the end of the line, the bot will attack using "first round" attack and so on.
+At the end of the line, the bot will go back at the beginning ("first round" ability then "second", ...).
 
 
 For example : 
