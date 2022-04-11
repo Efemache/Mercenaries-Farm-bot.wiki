@@ -1,7 +1,7 @@
 # settings.ini
 
 ## [BotSettings]
-monitor : 1 if you have only one monitor or if you want to use your first monitor
+```monitor``` : 1 if you have only one monitor or if you want to use your first monitor
 
 Monitor Resolution : 1920x1080 is the only resolution supported for now (with Hearthstone in windowed mode)
 
