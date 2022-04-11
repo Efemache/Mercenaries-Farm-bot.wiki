@@ -26,4 +26,5 @@ ScreenPrinting=false
 # Linux users 
 
 For me, ```log.config``` is here :
-\[Heathstone wine directory\]```/drive_c/users/franck/Local Settings/Application Data/Blizzard/Hearthstone```
+
+\<Heathstone wine directory\>```/drive_c/users/franck/Local Settings/Application Data/Blizzard/Hearthstone```
