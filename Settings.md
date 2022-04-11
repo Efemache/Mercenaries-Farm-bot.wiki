@@ -13,7 +13,7 @@ location : use the name of the bounty
 
 mode : "Normal" or "Heroic"
 
-level : put the level you want to start in the selected Bounty. When there is several levels with the same "name" (like "level 30"), you can check in the "file/1920x1080/level" directory to find the right image for your level and use its name as a level like : 30b or 30c etc...
+level : put the level you want to start in the selected Bounty. When there is several levels with the same "name" (like "level 30"), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : 30b or 30c etc...
 
 WaitForEXP : the bot will wait "WaitForEXP" minutes during a battle. The battle will take longer (if not 0) and will give your more EXP for the Hearthstone reward track
 
