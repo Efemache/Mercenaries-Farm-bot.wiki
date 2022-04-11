@@ -1,5 +1,3 @@
-# log.config
-
 MFB uses Zone.log file (filled by Hearthstone during battle) to find your mercenaries on board.
 
 To be filled, you need to add a configuration in the "log.config" file.
@@ -8,7 +6,7 @@ Go to %LocalAppData%/Blizzard/Hearthstone (Paste that path in the run dialog - W
 
 (probably C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone\log.config)
 
-## ```log.config``` exists
+# ```log.config``` exists
 1. Add these lines in your log.config  : 
 ```
 [Zone]
@@ -20,7 +18,7 @@ ScreenPrinting=false
 
 2. Restart Hearthstone
 
-## ```log.config``` doesn't exist
+# ```log.config``` doesn't exist
 
 1. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/dev2/tools/log.config) in this directory
 2. Restart Hearthstone
