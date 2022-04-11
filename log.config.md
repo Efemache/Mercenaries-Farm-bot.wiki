@@ -22,3 +22,7 @@ ScreenPrinting=false
 
 1. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/dev2/tools/log.config) in this directory
 2. Restart Hearthstone
+
+# Linux users 
+
+For me, ```log.config``` is here : <Heathstone wine directory>```/drive_c/users/franck/Local Settings/Application Data/Blizzard/Hearthstone```
