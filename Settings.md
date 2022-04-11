@@ -24,6 +24,8 @@ GameDir : (Mandatory) set your Hearthstone directory because the bot will check 
 
 stopAtStranger : "True" if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick
 
+
+
 # log.config
 
 MFB uses Zone.log file (filled by Hearthstone during battle) to find your mercenaries on board.
