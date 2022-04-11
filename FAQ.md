@@ -65,20 +65,7 @@ It's related to the first person who took screenshots for the bot; he did it wit
 ## Mercenaries don't attack
 Zone.log (Heartsthone log file) is probably not filled during battle.
 
-Add these lines in your log.config (C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone\log.config) : 
-
-```
-[Zone]
-LogLevel=1
-FilePrinting=true
-ConsolePrinting=false
-ScreenPrinting=false
-```
-
-If this file doesn't exist : 
-1. Go to %LocalAppData%/Blizzard/Hearthstone (Paste that path in the run dialog - Win+R to open)
-2. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/dev2/tools/log.config) in this directory
-3. Restart Hearthstone
+Read [these instructions](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#logconfig) to solve the problem
 
 # Dev 
 ## How-to participate
