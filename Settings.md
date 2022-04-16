@@ -32,6 +32,8 @@ You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Setting
 
 
 
+
+
 # log.config
 
 MFB uses Zone.log file (filled by Hearthstone during battle) to find your mercenaries on board.
@@ -57,6 +59,10 @@ If this file doesn't exist :
 For me, ```log.config``` is here :
 
 ```drive_c/users/<your user>/Local Settings/Application Data/Blizzard/Hearthstone```
+
+
+
+
 
 # combo.ini
 This file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).
