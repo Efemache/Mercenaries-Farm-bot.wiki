@@ -7,38 +7,9 @@ You need to have only one "location", "level", "mode", ...
 You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the necessary information to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
 
 
-## how to configure mercenaries attacks (conf/combo.ini)
-conf/combo.ini file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).
+## how to configure mercenaries attacks ?
 
-";" is used to disable a line. Delete ";" at the beginning of a line to enable the mercenary.
-
-Each battle round is seperated by a ','.
-
-"1" means "use the first ability"
-
-"2" means "use the second ability"
-
-"3" means "use the third ability"
-
-"0" means "don't attack"
-
-At the end of the line, the bot will go back at the beginning ("first round" ability then "second", ...).
-
-
-For example : 
-
-```
-Deathwing=0,1,3
-;Leeroy Jenkins=3
-```
-Deathwing :  
-- won't attack on the first round
-- will use first ability on the second round
-- third ability on third round
-- won't attack on fourth round
-- etc...
-
-Leeroy Jenkins is "disabled" (or "not configured") so the bot will use his first ability every time.
+You need to edit your [conf/combo.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#comboini)
 
 # Starting the bot
 ## error message "'pip' is not recognized as an internal or external command, operable program or batch file."
