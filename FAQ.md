@@ -1,10 +1,7 @@
 # Configuration 
-## settings.ini
-"#" is used to disable a line. Delete "#" at the beginning of a line to enable the option.
+## how-to choose travelpoint/bounty/level ?
 
-You need to have only one "location", "level", "mode", ...
-
-You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the necessary information to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
+You need to configure your [conf/settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini)
 
 
 ## how to configure mercenaries attacks ?
