@@ -3,9 +3,13 @@
 Information on new features [here](https://github.com/Efemache/Mercenaries-Farm-bot/issues/14)
 
 ## New bot/code
-Branch "main" to use daily
 
-Branch "Dev" to tests some bugfix, new features, ...
+Use a [tagged version](https://github.com/Efemache/Mercenaries-Farm-bot/tags) if you're not interested in new feature and only want a version working with the last Hearthstone patch.
+
+Use branch [main](https://github.com/Efemache/Mercenaries-Farm-bot) daily if you want last well tested version (with bugfix and some new features)
+
+Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to tests some bugfix, new features, ... but this branch can break sometimes (as we dev here).
+
 
 
 ## The bot is not ready for every pc but it works with limited support
