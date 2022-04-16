@@ -5,7 +5,6 @@
 
 You need to have only one "location", "level", "mode", ...
 
-You'll find [here](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings) the necessary information to configure [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings)
 
 ## [BotSettings] section
 ```monitor``` : 1 if you have only one monitor or if you want to use your first monitor
