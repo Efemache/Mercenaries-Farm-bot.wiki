@@ -41,4 +41,4 @@ Fork the "dev2" branch.
 
 It's better to tell me what you're going to do (so I don't push too much code, at first, if you're doing a lot of modifications).
 
-Send me a pull request / merge resquest on "dev2" branch. After testing it and merging - with eventually new code - I'll merge it in "main" branch.
+Send me a pull request / merge resquest on "dev2" branch. After merging it with probably some other new code and some tests, I'll merge it in "main" branch.
