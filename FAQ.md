@@ -1,12 +1,12 @@
 # Configuration 
 ## how-to choose travelpoint/bounty/level ?
 
-You need to configure your [conf/settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini)
+You need to configure your [conf/user/settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini)
 
 
 ## how to configure mercenaries attacks ?
 
-You need to edit your [conf/combo.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#comboini)
+You need to edit your [conf/user/combo.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#comboini)
 
 # Starting the bot
 ## error message "'pip' is not recognized as an internal or external command, operable program or batch file."
