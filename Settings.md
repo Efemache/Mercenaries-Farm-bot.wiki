@@ -49,7 +49,7 @@ ScreenPrinting=false
 
 If this file doesn't exist : 
 1. Go to ```%LocalAppData%/Blizzard/Hearthstone``` (Paste that path in the run dialog - Win+R to open)
-2. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/dev2/tools/log.config) in this directory
+2. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/main/tools/log.config) in this directory
 3. Restart Hearthstone
 
 
