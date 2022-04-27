@@ -1,6 +1,6 @@
 # Welcome to -= Hearthstone Mercenaries Farm bot =- Wiki
 ## News
-Information on new features [here](https://github.com/Efemache/Mercenaries-Farm-bot/issues/14)
+Find information about new features [on twitter](https://twitter.com/MercenariesFarm)
 
 ## New bot/code
 
@@ -13,11 +13,10 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 
 
 ## The bot is not ready for every pc but it works with limited support
-* 1920x1080 screen resolution with HS in windowed mode
-* I need somebody to take neew screenshots in real 1920x1080 so it can work for 1920 screen in fullscreen and in windowed mode (I don't have time to do it myself because I already have a lot to do with the code) 
+* Hearthstone in fullscreen and 1920x1080 resolution OR higher screen resolution with Hearhtstone in windowed mode and 1920x1080 resolution
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text but I'm working on a new version to support multi-languages)
-* Travel point : The Barrens, Felwood & Winterfall (Normal & Heroic) + Blackrock (Normal)
+* Travel point : from "The Barrens" to "Alterac"
 
 ## What I stopped to support
 * groups creation
@@ -25,7 +24,6 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 Why ? I don't have time to test it and I think it's easier for users to create a group in Hearthstone than to modify a setting.ini to put some heroes number AND this feature takes time to maintain ... so require time for no added value (to users).
 
 ## Any help is welcome and needed. There is a lot of things to do
-* screenshots (every body can do it),
 * tests (start bot with hearthstone and fill issues),
 * code
 
@@ -43,7 +41,7 @@ I won't work on something to beat other (real) players.
 
 ### Bugs to solve
 - encounter : ~~there is some bugs~~ ~~there is one last bug when you met Mysterious Stranger just before the boss~~
-- encounter : wait when a completed task is shown or (sometimes) the bot get stuck 
+- encounter : ~~wait when a completed task is shown or (sometimes) the bot get stuck~~
 - battle : ~~there is some bugs when trying to find an enemy so the bot doesn't attack~~ ✓
 
 
@@ -68,5 +66,5 @@ I won't work on something to beat other (real) players.
 ### Improvement
 - encounter : ~~try to find a battle ("Play" button) after each click on the map~~ ✓
 - code : ~~continue to make the code easier to read and add comments. A lot of cleanup necessary in find_ellements(), abilicks(), rand(), battlefind(), battle(), ...~~ ✓
-- group ( * ) : stop to use "page" configuration in settings.ini => only need to check the UI to detect if the page is for Protector, Fighter or Caster (* low priority)
+- ~~group : stop to use "page" configuration in settings.ini => only need to check the UI to detect if the page is for Protector, Fighter or Caster~~ (canceled)
 
