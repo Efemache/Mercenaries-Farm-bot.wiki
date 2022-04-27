@@ -22,12 +22,10 @@ Only English lang (in Hearthstone) is supported
 The bot uses image (in files/1920x1080/) to find where to click in Hearthstone window. The sizes of your screen need to be quite similar.
 
 If there is too much differences, the bot won't find where to click. That's why you need to have : 
-- a 1920 screen resolution
-- Hearthstone in a 1920 resolution
-- Hearthstone in windowed mode
-- let your taskbar visible
+- a 1920x1080 screen resolution AND a fullscreen Hearthstone in 1920x1080 resolution
+or
+- a higher monitor resolution AND Hearthstone windowed mode in 1920x1080 resolution
 
-It's related to the first person who took screenshots for the bot; he did it with a 1920 screen resolution but with HS in windowed mode, so it's not a true 1920x1080. You need to have a Hearthstone window size similar to screenshot size used for the bot.
 
 # During Battle
 ## Mercenaries don't attack
