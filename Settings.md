@@ -37,8 +37,12 @@ You need to have only one "location", "level", "mode", ...
 
 MFB uses Zone.log file (filled by Hearthstone during battle) to find your mercenaries on board.
 
-To be filled, you need to add these lines in your log.config (probably ```C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone\log.config```) : 
+Let's open or create log.config file with the correct info. Its default location is:
+* Win 7-10 / WINE: ```USER\AppData\Local\Blizzard\Hearthstone\```  (Paste ```%LocalAppData%/Blizzard/Hearthstone``` in the run dialog - Win+R to open)
+* Win XP / WINE: ```USER\Local Settings\Application Data\Blizzard\Hearthstone\```
+* Mac: ```~/Library/Preferences/Blizzard/Hearthstone/```
 
+To be filled, you need to add these lines in your log.config : 
 ```
 [Zone]
 LogLevel=1
@@ -48,18 +52,9 @@ ScreenPrinting=false
 ```
 
 If this file doesn't exist : 
-1. Go to ```%LocalAppData%/Blizzard/Hearthstone``` (Paste that path in the run dialog - Win+R to open)
-2. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/main/tools/log.config) in this directory
+1. Go to the default directory (as explained above)
+2. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/main/tools/log.config) in the previous directory
 3. Restart Hearthstone
-
-
-## Linux users 
-
-For me, ```log.config``` is here :
-
-```drive_c/users/<your user>/Local Settings/Application Data/Blizzard/Hearthstone```
-
-
 
 
 
