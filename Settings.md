@@ -52,7 +52,7 @@ ScreenPrinting=false
 ```
 
 If this file doesn't exist : 
-1. Go to the default directory (as explained above)
+1. Go to its default location (as explained above)
 2. Copy [this file](https://github.com/Efemache/Mercenaries-Farm-bot/blob/main/tools/log.config) in the previous directory
 3. Restart Hearthstone
 
