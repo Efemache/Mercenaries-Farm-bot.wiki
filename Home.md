@@ -16,7 +16,7 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 * Hearthstone in fullscreen and 1920x1080 resolution OR higher screen resolution with Hearhtstone in windowed mode and 1920x1080 resolution
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text but I'm working on a new version to support multi-languages)
-* Travel point : from "The Barrens" to "Alterac"
+* Travel point : from "The Barrens" to "Onyxia"
 
 ## What I stopped to support
 * groups creation
