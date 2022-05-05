@@ -16,6 +16,14 @@ During Python installation, you need to select "Add Python [...] to PATH" as you
 
 It's better to disable the long path limitation too.
 
+## error : Running without settings
+
+Copy the
+`conf/user/settings.ini.sample` into 
+`conf/user/settings.ini`
+
+Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini) to configure user parameters and don’t forget to set the mandatory settings.
+
 ## the bot doesn't click on "mercenary" menu (or on "Play" button or on bounty or level or ...)
 Only English lang (in Hearthstone) is supported 
 
