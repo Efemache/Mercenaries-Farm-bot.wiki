@@ -33,6 +33,21 @@ Zone.log (Heartsthone log file) is probably not filled during battle.
 
 Read [these instructions](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#logconfig) to solve the problem
 
+# After Battle
+## The bot doesn’t choose a Treasure
+Your logs probably look like this:
+```
+05-05-2022 12:23:44 [INFO    ] image_utils : Found UI_elements/win.png ( 0.85 ) 956 419
+05-05-2022 12:23:44 [DEBUG   ] log_board : Closing logfile: [...]/Program Files (x86)/Hearthstone/Logs/Zone.log
+05-05-2022 12:23:44 [DEBUG   ] encounter : [ SETH - END]
+05-05-2022 12:23:44 [INFO    ] main : Loop
+05-05-2022 12:23:46 [INFO    ] image_utils : Looked for buttons/join_button.png ( 0.85 )
+```
+It happens (on purpose) when you launch the bot at the beginning of an already started battle.
+
+It’s a needed feature if you don’t want the bot to choose itself a path (on encounter map) after a battle.
+
+
 # Dev 
 ## How-to participate
 Fork the "dev2" branch.
