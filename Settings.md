@@ -87,6 +87,7 @@ Deathwing :
 - will use first ability on the second round
 - third ability on third round
 - won't attack on fourth round
+- will use first ability on the fifth round
 - etc...
 
 Leeroy Jenkins is "disabled" (or "not configured") so the bot will use his first ability every time.
