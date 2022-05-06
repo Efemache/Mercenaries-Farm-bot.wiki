@@ -13,7 +13,7 @@ You need to have only one "location", "level", "mode", ...
 
 ```bot_speed``` : if you change it, some bot actions will be slower/faster  
 
-```MouseSpeed``` : you can change the mouse speed. Don't put a low value like 0
+```MouseSpeed``` : you can change the mouse speed. Don't put a low value like ```0```
 
 ```location``` : use the name of the Travel point (```The Barrens```, ```Felwood```, ```Blackrock```, ...)
 
