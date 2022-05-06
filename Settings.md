@@ -25,7 +25,7 @@ You need to have only one "location", "level", "mode", ...
 
 ```WaitForEXP``` : the bot will wait "WaitForEXP" seconds during a battle (each turn). The battle will take longer (if not ```0```) and will give your more EXP for the Hearthstone reward track
 
-```quitBeforeBossFight``` : ```True``` if you want to retire from the bounty just before the final boss (or ```False``` if you don't want). When you use the same level, there is a good chance that this bounty doesn't bring you coins that you will use (because your mercenaries are already maxed). So, instead, sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specifi mercenary.
+```quitBeforeBossFight``` : ```True``` if you want to retire from the bounty just before the final boss (or ```False``` if you don't want to). When you use the same level, there is a good chance that this bounty doesn't bring you coins that you will use (because your mercenaries are already maxed). So, instead, sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specifi mercenary.
 
 ```stopAtStranger``` : ```True``` if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick. Default : ```False```
 
