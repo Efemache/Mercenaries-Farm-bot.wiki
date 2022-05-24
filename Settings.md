@@ -21,7 +21,7 @@ You need to have only one "location", "level", "mode", ...
 
 ```level``` : put the level you want to start in the selected Bounty. When there is several levels with the same difficulty level (like ```30```), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : ```30b``` or ```30c``` etc...
 
-```GameDir``` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle
+```GameDir``` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle. For Windows users, it should be something like this ```C:\Program Files (x86)\Hearthstone```
 
 ```WaitForEXP``` : the bot will wait "WaitForEXP" seconds during a battle (each turn). The battle will take longer (if not ```0```) and will give your more EXP for the Hearthstone reward track
 
