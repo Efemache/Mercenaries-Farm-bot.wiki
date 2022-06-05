@@ -1,4 +1,9 @@
-# settings.ini
+# settings.ini (conf/user/settings.ini)
+
+## creation
+Copy conf/user/settings.sample.ini to conf/user/settings.ini
+
+⚠️ Set, at least, GameDir to your Heartstone installation directory.
 
 ## usage
 "#" is used to disable a line. Delete "#" at the beginning of a line to enable the option.
