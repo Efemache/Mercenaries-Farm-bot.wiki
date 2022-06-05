@@ -16,13 +16,13 @@ During Python installation, you need to select "Add Python [...] to PATH" as you
 
 It's better to disable the long path limitation too.
 
-## error : Running without settings
+## error : Settings file is missing section 'BotSettings'
 
 Copy the
 `conf/user/settings.ini.sample` into 
 `conf/user/settings.ini`
 
-/!\ Windows users: there is no conf/user/settings.ini by default. If you see one, that's because it's the settings.ini.sample and Windows is hidding the extension (.sample)
+⚠️ Windows users: there is no `conf/user/settings.ini` by default. If you see one, that's because it's the `settings.ini.sample` and Windows is hidding the extension (.sample)
 
 Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini) to configure user parameters and don’t forget to set the mandatory settings.
 
