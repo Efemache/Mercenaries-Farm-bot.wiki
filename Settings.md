@@ -40,7 +40,7 @@ You need to have only one "location", "level", "mode", ...
 
 # log.config
 
-MFB uses Zone.log file (filled by Hearthstone during battle) to find your mercenaries on board.
+MFB uses `Zone.log` file (filled by Hearthstone during battle) to find your mercenaries on board.
 
 Let's open or create log.config file with the correct info. Its default location is:
 * Win 7-10 / WINE: ```USER\AppData\Local\Blizzard\Hearthstone\```  (Paste ```%LocalAppData%/Blizzard/Hearthstone``` in the run dialog - Win+R to open)
