@@ -8,7 +8,7 @@ Copy `conf/user/settings.sample.ini` to `conf/user/settings.ini`
 ## usage
 `#` is used to disable a line. Delete `#` at the beginning of a line to enable the option.
 
-You need to have only ~one~ "location", "level", "mode", ...
+You need to have only _one_ "location", "level", "mode", ...
 
 
 ## [BotSettings] section
