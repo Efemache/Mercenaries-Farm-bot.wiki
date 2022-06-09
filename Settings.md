@@ -66,17 +66,17 @@ If this file doesn't exist :
 # combo.ini
 This file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).
 
-"#" is used to disable a line. Delete "#" at the beginning of a line to enable the mercenary.
+`#` is used to disable a line. Delete `#` at the beginning of a line to enable the mercenary.
 
-Each battle round is seperated by a ','.
+Each battle round is seperated by a `,`.
 
-"1" means "use the first ability"
+`1` means "use the first ability"
 
-"2" means "use the second ability"
+`2` means "use the second ability"
 
-"3" means "use the third ability"
+`3` means "use the third ability"
 
-"0" means "don't attack"
+`0` means "don't attack"
 
 At the end of the line, the bot will go back at the beginning ("first round" ability then "second", ...).
 
