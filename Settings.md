@@ -106,4 +106,4 @@ On the second turn, Balinda will use the third ability, which is a "choose one" 
 
 In this example above, Balinda will choose the second card.
 
-Mercenaries supporting it are : Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus
+Example of mercenaries supporting it : `Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus`
