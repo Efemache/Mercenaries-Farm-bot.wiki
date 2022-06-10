@@ -97,8 +97,13 @@ Deathwing :
 
 Leeroy Jenkins is "disabled" (or "not configured") so the bot will use his first ability every time.
 
-To choose the second card after a "Choose One" ability, use `:chooseone=2` to use the second card. Here, find an example: 
+## Choose One ability
+To choose the card after a "Choose One" ability, use `:chooseone=2` to select the second card. Here, find an example: 
 ```
 Balinda Stonehearth=1,3:chooseone=2,2
 ```
-On the second turn, Balinda will use the third ability which is a "choose one" ability which need to make a second choice. In this example above, Balinda will choose the second card.
+On the second turn, Balinda will use the third ability, which is a "choose one" ability, requiring to make a choice between 2 or 3 cards
+
+In this example above, Balinda will choose the second card.
+
+Mercenaries supporting it are : Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus
