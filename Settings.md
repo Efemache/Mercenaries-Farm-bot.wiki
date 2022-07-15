@@ -28,7 +28,7 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 ```GameDir``` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle. For Windows users, it should be something like this ```C:\Program Files (x86)\Hearthstone```
 
-```WaitForEXP``` : the bot will wait "WaitForEXP" seconds during a battle (each turn). The battle will take longer (if not ```0```) and will give your more EXP for the Hearthstone reward track
+```WaitForEXP``` : the bot will wait "WaitForEXP" seconds during a battle. The battle will take longer (if not ```0```) and will give your more XP for the Hearthstone reward track
 
 ```quitBeforeBossFight``` : ```True``` if you want to retire from the bounty just before the final boss (or ```False``` if you don't want to). When you use the same level, there is a good chance that this bounty doesn't bring you coins that you will use (because your mercenaries are already maxed). So, instead, sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specifi mercenary.
 
