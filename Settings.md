@@ -30,12 +30,10 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 ```WaitForEXP``` : the bot will wait "WaitForEXP" seconds during a battle. The battle will take longer (if not ```0```) and will give your more XP for the Hearthstone reward track
 
-`quitBeforeBossFight`:  (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together)
+`quitBeforeBossFight`:  (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
+Set it to `True` if you want to quit the bounty just before the final boss. When you always select the same level bounty, there is a good chance that it doesn't bring you coins that you will use (because your mercenaries are already maxed). Sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specific mercenary.
 
-`True` if you want to retire from the bounty just before the final boss (or `False` if you don't want to). When you use the same level, there is a good chance that this bounty doesn't bring you coins that you will use (because your mercenaries are already maxed). So, instead, sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specific mercenary.
-
-`stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together)
-
+`stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
 Set it to `True` if you want the bot to stop before the final boss (so, you can do it yourself for example). 
 
 ```stopAtStranger``` : ```True``` if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick. Default : ```False```
