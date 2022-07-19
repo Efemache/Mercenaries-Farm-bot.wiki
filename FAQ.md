@@ -33,6 +33,7 @@ The bot uses image (in files/1920x1080/) to find where to click in Hearthstone w
 
 If there is too much differences, the bot won't find where to click. That's why you need to have : 
 - a 1920x1080 screen resolution AND a fullscreen Hearthstone in 1920x1080 resolution
+
 or
 - a higher monitor resolution AND Hearthstone windowed mode in 1920x1080 resolution
 
@@ -56,6 +57,12 @@ Your logs probably look like this:
 It happens (on purpose) when you launch the bot at the beginning of an already started battle.
 
 It’s a needed feature if you don’t want the bot to choose itself a path (on encounter map) after a battle.
+
+# Features
+## Season Pass / Reward Track
+Yes, this feature is already available; the bot can wait to maximize XP earning.
+
+Read info in [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#botsettings-section)
 
 
 # Dev 
