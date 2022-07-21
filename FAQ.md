@@ -67,8 +67,8 @@ Read info in [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wik
 
 # Dev 
 ## How-to participate
-Fork the "dev2" branch.
-
-It's better to tell me what you're going to do (so I don't push too much code, at first, if you're doing a lot of modifications).
-
-Send me a pull request / merge resquest on "dev2" branch. After merging it with probably some other new code and some tests, I'll merge it in "main" branch.
+1) Fork the repo on GitHub and work on `dev2` branch
+2) Push to your own repo on Github (`dev2` branch)
+3) Make a "Pull Request" (in `dev2`) => you'll find easily how-to do it on your repo (Github shows you a diff with the original repo and propose to make a PR)
+4) I read and accept your code (in `dev2`)
+5) After some testing, I push to main
