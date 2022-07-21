@@ -67,8 +67,8 @@ Read info in [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wik
 
 # Dev 
 ## How-to participate
-1) Fork the repo on GitHub and work on `dev2` branch
-2) Push to your own repo on Github (`dev2` branch)
-3) Make a "Pull Request" (in `dev2`) => you'll find easily how-to do it on your repo (Github shows you a diff with the original repo and propose to make a PR)
+1) Fork the repo on GitHub and create a branch based on `dev2` branch
+2) Push to your own repo on Github (in your new branch)
+3) Make a "Pull Request" in `dev2` => you'll find easily how-to do it on your repo (Github shows you a diff with the original repo and propose to make a PR)
 4) I read and accept your code (in `dev2`)
-5) After some testing, I push to main
+5) After some testing, I push to `main`
