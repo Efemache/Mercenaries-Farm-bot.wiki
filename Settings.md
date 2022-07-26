@@ -16,7 +16,7 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 ```Monitor Resolution``` : ```1920x1080``` is the only resolution supported for now
 
-```bot_speed``` : if you change it, some bot actions will be slower/faster  
+```bot_speed``` : ~~if you change it, some bot actions will be slower/faster~~ (disable since july 25, 2022 because it wasn't really working)
 
 ```MouseSpeed``` : you can change the mouse speed. Don't put a low value like ```0```
 
