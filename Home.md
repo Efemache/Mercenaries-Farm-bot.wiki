@@ -16,7 +16,7 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 * Hearthstone in fullscreen and 1920x1080 resolution OR higher screen resolution with Hearhtstone in windowed mode and 1920x1080 resolution
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text but I'm working on a new version to support multi-languages)
-* Travel point : from "The Barrens" to "Onyxia"
+* Travel point : from "The Barrens" to "Sunken City"
 
 ## What I stopped to support
 * groups creation
@@ -48,7 +48,7 @@ I won't work on something to beat other (real) players.
 ### New features
 - campfire : ~~configure the bot to do tasks in campfire (heroes coins/equipements reward)~~ ✓
 - encounter : ~~prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)~~ ✓
-- encounter : avoid "legendary" battle because, most of the time, the bot will lose some mercenaries
+- encounter : ~~avoid "legendary" battle because, most of the time, the bot will lose some mercenaries~~ ✓ (since july 23, 2022)
 - encounter : avoid "upgrades" (sometimes it helps the final Boss)
 - battle : detect & attack taunt
 - battle : ~~detect Mercenaries on board (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)~~ ✓
