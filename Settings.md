@@ -38,9 +38,14 @@ Set it to `True` if you want the bot to stop before the final boss (so, you can 
 
 ```stopAtStranger``` : ```True``` if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick. Default : ```False```
 
+`preferprotector`: (`False` by default)
+Set it to `True` will make the bot prioritize Protector (red) battle when it has a choice beetween 2 battles.
 
+`preferfighter`: (`False` by default)
+Set it to `True` will make the bot prioritize Fighter (green) battle when it has a choice beetween 2 battles.
 
-
+`prefercaster`: (`False` by default)
+Set it to `True` will make the bot prioritize Caster (blue) battle when it has a choice beetween 2 battles.
 
 # log.config
 
