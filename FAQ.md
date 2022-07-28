@@ -9,6 +9,12 @@ You need to configure your [conf/user/settings.ini](https://github.com/Efemache/
 You need to edit your [conf/user/combo.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#comboini)
 
 # Starting the bot
+## AHK Not Installed
+It's not a problem. AHK was used in previous versions and we keep it for our firsts users.
+
+For new Windows users, MFB installs win32gui.
+
+
 ## error message "'pip' is not recognized as an internal or external command, operable program or batch file."
 
 During Python installation, you need to select "Add Python [...] to PATH" as you can see below.
