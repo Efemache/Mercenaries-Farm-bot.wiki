@@ -47,6 +47,9 @@ Set it to `True` will make the bot prioritize Fighter (green) battle when it has
 `prefercaster`: (`False` by default)
 Set it to `True` will make the bot prioritize Caster (blue) battle when it has a choice beetween 2 battles.
 
+``: use the URL you want to notify when the bot stops. For example, use [ifttt](https://ifttt.com/) to create the webhook notification. 
+When the bot stops it will send the POST HTTP request to the webhook URL with the message body.
+
 # log.config
 
 MFB uses `Zone.log` file (filled by Hearthstone during battle) to find your mercenaries on board.
