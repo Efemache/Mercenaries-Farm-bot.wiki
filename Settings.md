@@ -16,7 +16,7 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 ```Monitor Resolution``` : ```1920x1080``` is the only resolution supported for now
 
-```bot_speed``` : ~~if you change it, some bot actions will be slower/faster~~ (disable since july 25, 2022 because it wasn't really working)
+~~```bot_speed``` : if you change it, some bot actions will be slower/faster~~ (disabled since july 25, 2022 because it wasn't really working)
 
 ```MouseSpeed``` : you can change the mouse speed. Don't put a low value like ```0```
 
@@ -36,7 +36,7 @@ Set it to `True` if you want to quit the bounty just before the final boss. When
 `stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
 Set it to `True` if you want the bot to stop before the final boss (so, you can do it yourself for example). 
 
-```stopAtStranger``` : ```True``` if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick. Default : ```False```
+`stopAtStranger` : `True` if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick. Default : ```False```
 
 `preferprotector`: (`False` by default)
 Set it to `True` will make the bot prioritize Protector (red) battle when it has a choice beetween 2 battles.
@@ -47,7 +47,7 @@ Set it to `True` will make the bot prioritize Fighter (green) battle when it has
 `prefercaster`: (`False` by default)
 Set it to `True` will make the bot prioritize Caster (blue) battle when it has a choice beetween 2 battles.
 
-``: use the URL you want to notify when the bot stops. For example, use [ifttt](https://ifttt.com/) to create the webhook notification. 
+`notificationURL`: use the URL you want to notify when the bot stops. For example, use [ifttt](https://ifttt.com/) to create the webhook notification. 
 When the bot stops it will send the POST HTTP request to the webhook URL with the message body.
 
 # log.config
