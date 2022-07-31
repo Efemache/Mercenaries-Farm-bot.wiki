@@ -114,8 +114,9 @@ To choose the card after a "Choose One" ability, use `:chooseone=2` to select th
 ```
 Balinda Stonehearth=1,3:chooseone=2,2
 ```
-On the second turn, Balinda will use the third ability, which is a "choose one" ability, requiring to make a choice between 2 or 3 cards
+On the second turn, Balinda will use the third (`3`) ability, which is a "choose one" ability, requiring to make a choice between 2 cards. In this example above, Balinda will choose the second card (`:chooseone=2`).
 
-In this example above, Balinda will choose the second card.
+On third turn , Balinda will use the second (`2`) ability (`,` is the separator).
+On fourth turn, the bot start from the beginning (start of the line), so Balinda will use the first (`1`) ability
 
 Example of mercenaries supporting it : `Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus`
