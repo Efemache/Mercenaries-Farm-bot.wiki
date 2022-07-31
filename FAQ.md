@@ -4,9 +4,14 @@
 You need to configure your [conf/user/settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini)
 
 
-## how to configure mercenaries attacks ?
+## how-to configure mercenaries attacks ?
 
 You need to edit your [conf/user/combo.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#comboini)
+
+## how-to change the group's name (default: Botwork) ?
+
+Create your own screenshot (in-game) and put it in MFB directory :
+`conf/user/buttons/group_name.png`
 
 # Starting the bot
 ## AHK Not Installed
@@ -25,10 +30,9 @@ It's better to disable the long path limitation too.
 ## error : Settings file is missing section 'BotSettings'
 
 Copy the
-`conf/user/settings.ini.sample` into 
+`conf/user/settings.sample.ini` into 
 `conf/user/settings.ini`
 
-⚠️ Windows users: there is no `conf/user/settings.ini` by default. If you see one, that's because it's the `settings.ini.sample` and Windows is hidding the extension (.sample)
 
 Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini) to configure user parameters and don’t forget to set the mandatory settings.
 
@@ -77,4 +81,4 @@ Read info in [settings.ini](https://github.com/Efemache/Mercenaries-Farm-bot/wik
 2) Push to your own repo on Github (in your new branch)
 3) Make a "Pull Request" in `dev2` => you'll find easily how-to do it on your repo (Github shows you a diff with the original repo and propose to make a PR)
 4) I read and accept your code (in `dev2`)
-5) After some testing, I push to `main`
+5) After some testing (with others code), and when the bot is stable enough, I push to `main`
