@@ -10,7 +10,7 @@ You need to edit your [conf/user/combo.ini](https://github.com/Efemache/Mercenar
 
 ## how-to change the group's name (default: Botwork) ?
 
-Create your own screenshot (in-game) and put it in MFB directory :
+Create your own screenshot (in-game, on "Choose a Team" screen) and put it in MFB directory :
 `conf/user/buttons/group_name.png`
 
 # Starting the bot
