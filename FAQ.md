@@ -57,6 +57,7 @@ Read [these instructions](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/
 # Features
 ## Stop / Pause MFB
 Windows: you can alt+tab and then quickly ctrl+pause/break or ctrl+c to stop it
+
 Linux: ctrl+z to pause (use `%1` to resume) or ctrl+c to stop it
 ## Season Pass / Reward Track
 Yes, this feature is already available; the bot can wait to maximize XP earning.
