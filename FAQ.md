@@ -45,7 +45,7 @@ If there is too much differences, the bot won't find where to click. That's why 
 - a 1920x1080 screen resolution AND a fullscreen Hearthstone in 1920x1080 resolution
 
 or
-- a higher monitor resolution AND Hearthstone windowed mode in 1920x1080 resolution
+- a higher monitor resolution (>1920 x >1080) AND Hearthstone windowed mode in 1920x1080 resolution
 
 
 # During Battle
