@@ -236,7 +236,7 @@ Deathwing :
 - will use first ability on the fifth round
 - etc...
 
-Leeroy Jenkins is "disabled" (or "not configured") so the bot will use his first ability every time.
+Leeroy Jenkins is "disabled" (or "not configured") by user so the bot will use its first ability every time if it is not configured in MFB (conf/system/combo.ini).
 
 ## Choose One ability
 To choose the card after a "Choose One" ability, use `:chooseone=2` to select the second card. Here, find an example: 
