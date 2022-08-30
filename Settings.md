@@ -170,15 +170,38 @@ Y'Shaarj=1,2
 
 
 [Neutral]
+#Bladehand Berserker=1
+#Devilsaur=1
 #Dragonmaw Poacher=1
 #Drakonid=1
-#Imp Familiar=2
-#Jade Golem=1
-mukla's big brother=1
+Eudora's Cannon=0
+#Fathom Guard=1
+#Felfin Navigator=1
+#Giantfin=1
+#Greater Golem=1
+#Hozen Troublemaker=1
+#Huffer=1
+#Hulking Overfiend=1
+#Hungry Naga=1
+Imp Familiar=2
+Jade Golem=0
+Lesser Fire Elemental=2
+#Lesser Water Elemental=1
+#Marching Murlocs=1
+#Misha=1
+#Mogu Conqueror=1
+Mukla's big brother=0
 #Nightmare Viper=1
+#Patchling=1
+#Pufferfisher=1
+#Saurok Raider=1
+#Spawn of N'Zoth=1
 #Spud M.E.=1
+Stonemaul Banner=2
+#Superior Golem=1
 #Void Consumer=1
 #Water Elemental=1
+Warlord Parjesh=0
 ```
 </details>
 
