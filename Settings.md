@@ -75,7 +75,113 @@ If this file doesn't exist :
 
 
 
-# combo.ini
+# combo.ini (conf/user/combo.ini)
+<details><summary><i>Click here to find an example file</i></summary>
+
+```
+[Mercenary]
+Alexstrasza=1,3
+Anduin Wrynn=1,2
+Antonidas=1
+Baine Bloodhoof=1,2,3
+#Balinda Stonehearth=2,3:chooseone=2
+Balinda Stonehearth=1
+Baron Geddon=2
+Blademaster Samuro=1,3
+Blink Fox=1,1,2
+Brann BRonzebeard=1,2,3
+Brightwing=1
+Bru'kan=1
+#Bru'kan=1,1,3
+C'Thun=1,2
+Cairne Bloodhoof=1
+Captain Galvangar=1,3,2
+Cariel Roame=2
+Chi-Ji=1,1,3
+Cookie, the Cook=1
+Cornelius Roame=1,2,2
+Diablo=1,2,3,2,3,2,3
+Edwin, Defias Kingpin=1,2,3
+Elise Starseeker=1
+Eudora=1,2
+Fathom-Lord Karathress=1,2
+kazakus, golem shaper=1
+Garrosh Hellscream=1,3
+Gruul=1,2,3
+Grommash Hellscream=2,3
+Guff Runetotem=2
+Illidan Stormrage=1,3,2
+Jaina Proudmoore=1,3,2
+King Krush=1,2,3
+Kurtrus Ashfallen=1,3,2,3,2
+Lady Anacondra=1
+Lady Vashj=1,2,3
+Leeroy Jenkins=1,2,3
+Lokholar the Ice Lord=1
+Long'xin=1
+Lord Slitherspear=1,2,3
+Lorewalker Cho=1,2,3
+Malfurion=1
+Mannoroth=1,3
+Millhouse Manastorm=1,2,3
+Morgl the Oracle=1,2,1,2,1,2
+Mr. Smite=1
+Murky=1,3
+Mutanus=1,2,2,2,2,2,2,2
+Natalie Seline=1,3
+Nefarian=1,3
+Niuzao=1,3
+Patches the Pirate=1,2,3
+Old Murk-Eye=1,2,3,2,3,2,3
+Onyxia=1,3
+Prophet Velen=1,3
+Queen Azshara=1,2,3
+Ragnaros=2
+Rathorian=1,3,2
+Rexxar=1,2
+Rokara=1,3
+Scabbs Cutterbutter=1,3
+Sir Finley=1,3,2
+Sinestra=1,3,2
+Sky Admiral Rogers=1,3
+Sneed=1,2
+Tamsin Roame=1
+Tavish Stormpike=1
+the lich king=1,2
+#Thrall=2
+Tidemistress Athissa=1,1,3,3
+Trigore the Lasher=1
+Tyrael=1,3,2
+Tyrande Whisperwind=1
+Vanessa VanCleef=1
+Vanndar Stormpike=1,1,3
+Varden Dawngrasp=1
+Varian Wrynn=3
+Varok Saurfang=1,2
+Vol'jin=1,2
+War Master Voone=1,2,3
+Wrathion=1,2,3
+Yogg-Saron=1,2
+Yu'lon=1
+Xuen=1,2,3
+Xyrella=1,3
+Yrel=1,2,3
+Y'Shaarj=1,2
+
+
+[Neutral]
+#Dragonmaw Poacher=1
+#Drakonid=1
+#Imp Familiar=2
+#Jade Golem=1
+mukla's big brother=1
+#Nightmare Viper=1
+#Spud M.E.=1
+#Void Consumer=1
+#Water Elemental=1
+```
+</details>
+
 This file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).
 
 `#` is used to disable a line. Delete `#` at the beginning of a line to enable the mercenary.
