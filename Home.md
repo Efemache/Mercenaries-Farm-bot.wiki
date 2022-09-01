@@ -13,7 +13,7 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 
 
 ## The bot is not ready for every pc but it works with limited support
-* Hearthstone in fullscreen and 1920x1080 resolution OR higher screen resolution with Hearhtstone in windowed mode and 1920x1080 resolution
+* 16:9 resolution windowed (screen resolution need to be higher than HS resolution for width AND height) and fullscreen
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text but I'm working on a new version to support multi-languages)
 * Travel point : from "The Barrens" to "Sunken City"
