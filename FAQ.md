@@ -52,9 +52,7 @@ or
 ## Mercenaries don't attack
 Zone.log (Heartsthone log file) is probably not filled during battle.
 
-Follow instructions in these issue :
-
-https://github.com/Efemache/Mercenaries-Farm-bot/issues/138
+Read [these instructions](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#logconfig) and if it doesn’t work, follow instructions in issue [#138](https://github.com/Efemache/Mercenaries-Farm-bot/issues/138)
 
 # Features
 ## Stop / Pause MFB
