@@ -14,7 +14,7 @@ You need to have **only one** `location`, `level`, `mode`, ...
 ## [BotSettings] section
 ```monitor``` : ```1``` if you have only one monitor or if you want to use your first monitor. Change this number to use another monitor.
 
-`Resolution` : `1920x1080` is the default resolution (and the only supported officially) but soon, you will be able to use other 16:9 resolutions (`Monitor Resolution` will be replaced by `Resolution`)
+`Resolution` : `1920x1080` is the default resolution (and the only officially supported) but soon, you are able to use other 16:9 resolutions
 
 ~~```bot_speed``` : if you change it, some bot actions will be slower/faster~~ (disabled since july 25, 2022 because it wasn't really working)
 
