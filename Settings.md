@@ -20,7 +20,7 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 ```MouseSpeed``` : you can change the mouse speed. Don't put a low value like ```0```
 
-```location``` : use the name of the Travel point (```The Barrens```, ```Felwood```, ```Blackrock```, ...)
+```location``` : use the name of the Travel point (```Barrens```, ```Felwood```, ```Blackrock```, ...)
 
 ```mode``` : ```Normal``` or ```Heroic```
 
