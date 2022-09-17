@@ -37,12 +37,12 @@ Copy the
 Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini) to configure user parameters and don’t forget to set the mandatory settings.
 
 ## the bot doesn't click on "mercenary" menu (or on "Play" button or on bounty or level or ...)
-Only English lang (in Hearthstone) and 16:9 resolution are supported
+Only English lang (in Hearthstone) and 16:9 resolution are supported.
 
-The bot uses images (in files/<resolution>/) to find where to click in Hearthstone window. The sizes of your hearthstone screen need to be quite similar.
+The bot uses images (in `files/<resolution>/` directory) to find where to click in Hearthstone window. The sizes of your hearthstone screen need to be quite similar.
 
 If there is too much differences, the bot won't find where to click. That's why you need to have : 
-- Hearthstone in fullscreen
+- Hearthstone in fullscreen, with the same resolution than your screen/monitor
 
 or
 - a higher monitor resolution (>HS_width x >HS_height) AND Hearthstone in windowed mode
