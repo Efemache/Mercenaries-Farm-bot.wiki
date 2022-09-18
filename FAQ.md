@@ -45,7 +45,7 @@ If there is too much differences, the bot won't find where to click. That's why 
 - Hearthstone in fullscreen, with the same resolution than your screen/monitor
 
 or
-- a higher monitor resolution (>HS_width x >HS_height) AND Hearthstone in windowed mode
+- Hearthstone in windowed mode, with a higher screen/monitor resolution (>HS_width x >HS_height)
 
 
 # During Battle
