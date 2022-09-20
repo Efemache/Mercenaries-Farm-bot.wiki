@@ -58,7 +58,7 @@ I won't work on something to beat other (real) players.
     - stop/start/pause the bot
     - configure the bot (lang, resolution, travel point and level supported selection, ...)
 - support : multi-language support (only need to load image in memory, add a "LANG=" in settings, and load image from "/files/LANG/....png" if it exists or "files/all/...png" if it don't) (better to use a lot of images without text)
-- support : multi-resolution. Potentially possible in memory to resize images (to avoid images in 3 resolutions)
+- support : ~~multi-resolution. Potentially possible in memory to resize images (to avoid images in 3 resolutions)~~ ✓
 - version : alert user if a new bot version exists
 - version : alert user if a new Hearthstone version exists and we're not sure the bot will work with
 
