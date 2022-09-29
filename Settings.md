@@ -52,7 +52,7 @@ When the bot stops it will send the POST HTTP request to the webhook URL with th
 
 # log.config
 
-MFB uses `Zone.log` file (filled by Hearthstone during battle) to find your mercenaries on board.
+MFB uses `GameDir`/Logs/Zone.log file (filled by Hearthstone during battle) to find your mercenaries on board.
 
 Let's open or create log.config file with the correct info. Its default location is:
 * Win 7-10 / WINE: ```USER\AppData\Local\Blizzard\Hearthstone\```  (Paste ```%LocalAppData%/Blizzard/Hearthstone``` in the run dialog - Win+R to open)
