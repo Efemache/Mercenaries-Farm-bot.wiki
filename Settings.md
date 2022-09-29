@@ -59,7 +59,7 @@ Let's open or create log.config file with the correct info. Its default location
 * Win XP / WINE: ```USER\Local Settings\Application Data\Blizzard\Hearthstone\```
 * Mac: ```~/Library/Preferences/Blizzard/Hearthstone/```
 
-To be filled, you need to add these lines in your log.config : 
+To be filled, you need to add these lines in your *log.config* and restart Hearthstone : 
 ```
 [Zone]
 LogLevel=1
