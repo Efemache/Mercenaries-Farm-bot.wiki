@@ -11,7 +11,8 @@ You need to edit your [conf/user/combo.ini](https://github.com/Efemache/Mercenar
 ## how-to change the group's name (default: Botwork) ?
 
 Create your own screenshot (in-game, on "Choose a Party" screen) and put it in MFB directory :
-`conf/user/buttons/group_name.png`
+* `conf/user/buttons/group_name.png` (in main branch)
+* `conf/user/<resolution>/buttons/group_name.png` (in dev2 branch)
 
 # Starting the bot
 ## AHK Not Installed
