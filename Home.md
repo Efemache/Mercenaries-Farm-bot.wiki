@@ -2,6 +2,10 @@
 ## News
 Find information about new features [on twitter](https://twitter.com/MercenariesFarm)
 
+## Frequently Asked Questions
+
+Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ) before posting any question and
+
 ## New bot/code
 
 Use a [tagged version](https://github.com/Efemache/Mercenaries-Farm-bot/tags) if you're not interested in new feature and only want a version working with the last Hearthstone patch.
