@@ -4,7 +4,7 @@ Find information about new features [on twitter](https://twitter.com/Mercenaries
 
 ## Frequently Asked Questions
 
-Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ) before posting any question and
+Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ) before posting any question.
 
 ## New bot/code
 
