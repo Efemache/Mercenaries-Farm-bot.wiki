@@ -37,6 +37,11 @@ Copy the
 
 Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#settingsini) to configure user parameters and don’t forget to set the mandatory settings.
 
+
+## the mouse pointer doesn't move at all (Windows)
+Not an ideal solution but try to start the .bat as Admin (it works for some users).
+
+
 ## the bot doesn't click on "mercenary" menu (or on "Play" button or on bounty or level or ...)
 Only English lang (in Hearthstone) and 16:9 resolution are supported.
 
