@@ -60,6 +60,16 @@ or
 
 Read [these instructions](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/Settings#logconfig) and if it doesn’t work, follow instructions in issue [#146](https://github.com/Efemache/Mercenaries-Farm-bot/issues/146)
 
+## Mercenaries use first ability (or default ability in conf/system/combo.ini). Combo.ini (combo settings) doesn't work
+
+Your combo files (in `conf/user`) is probably named `combo.ini.ini` instead of `combo.ini`.
+
+It's because Windows hide your extension (the last 3 letters). You can confirm it if `settings` file (not `settings.ini`) exists in the same view.
+
+To solve this problem, 2 solutions: 
+* delete the last .ini (to only see "combo"), as Windows is hiding extension, your file will be named `combo.ini`
+* delete your file and use `combo.sample` file just by removing the `.sample` part in the name
+
 # Features
 ## Stop / Pause MFB
 Windows: you can alt+tab and then quickly ctrl+pause/break or ctrl+c to stop it
