@@ -20,7 +20,6 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 * 16:9 resolution windowed (screen resolution need to be higher than HS resolution for width AND height) and fullscreen
 * Linux and Windows (but I only can test on Linux)
 * Language : only English (because there is some screenshots with Hearhtstone English text ~~but I'm working on a new version to support multi-languages~~)
-* Travel point : from "The Barrens" to "Sunken City"
 
 ## What I stopped to support
 * groups creation
@@ -37,7 +36,7 @@ Feel free to help !
 ## What I won't support
 * PvP
 
-Why ? Because it's just a bot to help you levelup your mercenaries and win coins, that's all.
+Why ? Because it's just a bot to help you level-up your mercenaries and win coins, that's all.  
 I won't work on something to beat other (real) players.
 
 
