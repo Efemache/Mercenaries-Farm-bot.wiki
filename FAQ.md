@@ -67,9 +67,8 @@ Read [these instructions](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/
 
 ## Mercenaries use first ability (or default ability in conf/system/combo.ini). Combo.ini (combo settings) doesn't work
 
-Your combo files (in `conf/user`) is probably named `combo.ini.ini` instead of `combo.ini`.
-
-It's because Windows hide your extension (the last 3 letters). You can confirm it if `settings` file (not `settings.ini`) exists in the same view.
+Your combo files (in `conf/user`) is probably named `combo.ini.ini` instead of `combo.ini`.  You can confirm it by right-clicking on the file and going into "Properties".  
+It's because Windows hide your extension (the last 3 letters).
 
 To solve this problem, 2 solutions: 
 * delete the last .ini (to only see "combo"), as Windows is hiding extension, your file will be named `combo.ini`
