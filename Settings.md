@@ -36,8 +36,6 @@ Set it to `True` if you want to quit the bounty just before the final boss. When
 `stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
 Set it to `True` if you want the bot to stop before the final boss (so, you can do it yourself for example). 
 
-`stopAtStranger` : `True` if you want the bot to stop when it finds Mysterious Stranger letting you decide which task to pick. Default : ```False```
-
 `preferprotector`: (`False` by default)
 Set it to `True` will make the bot prioritize Protector (red) battle when it has a choice beetween 2 battles.
 
