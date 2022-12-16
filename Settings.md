@@ -12,23 +12,23 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 
 ## [BotSettings] section
-```monitor``` : ```1``` if you have only one monitor or if you want to use your first monitor. Change this number to use another monitor.
+`monitor` : `1` if you have only one monitor or if you want to use your first monitor. Change this number to use another monitor.
 
 `Resolution` : set it to Hearthstone resolution value. `1920x1080` is the default resolution (and the only officially supported) but you are able to use other 16:9 resolutions
 
-~~```bot_speed``` : if you change it, some bot actions will be slower/faster~~ (disabled since july 25, 2022 because it wasn't really working)
+~~`bot_speed` : if you change it, some bot actions will be slower/faster~~ (disabled since july 25, 2022 because it wasn't really working)
 
-```MouseSpeed``` : you can change the mouse speed. Don't put a low value like ```0```
+`MouseSpeed` : you can change the mouse speed. Don't put a low value like ```0```
 
-```location``` : use the name of the Travel point (```Barrens```, ```Felwood```, ```Blackrock```, ...)
+`location` : use the name of the Travel point (```Barrens```, ```Felwood```, ```Blackrock```, ...)
 
-```mode``` : ```Normal``` or ```Heroic```
+`mode` : `Normal` or `Heroic`
 
-```level``` : put the level you want to start in the selected Bounty. When there is several levels with the same difficulty level (like ```30```), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : ```30b``` or ```30c``` etc...
+`level` : put the level you want to start in the selected Bounty. When there is several levels with the same difficulty level (like `30`), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : `30b` or `30c` etc...
 
-```GameDir``` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle. For Windows users, it should be something like this ```C:\Program Files (x86)\Hearthstone```
+`GameDir` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle. For Windows users, it should be something like this `C:\Program Files (x86)\Hearthstone`
 
-```WaitForEXP``` : the bot will wait "WaitForEXP" seconds during a battle. The battle will take longer (if not ```0```) and will give your more XP for the Hearthstone reward track
+`WaitForEXP` : the bot will wait "WaitForEXP" seconds during a battle. The battle will take longer (if not `0`) and will give your more XP for the Hearthstone reward track
 
 `quitBeforeBossFight`:  (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
 Set it to `True` if you want to quit the bounty just before the final boss. When you always select the same level bounty, there is a good chance that it doesn't bring you coins that you will use (because your mercenaries are already maxed). Sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specific mercenary.
@@ -37,11 +37,9 @@ Set it to `True` if you want to quit the bounty just before the final boss. When
 Set it to `True` if you want the bot to stop before the final boss (so, you can do it yourself for example). 
 
 `preferprotector`: (`False` by default)
-Set it to `True` will make the bot prioritize Protector (red) battle when it has a choice beetween 2 battles.
-
+Set it to `True` will make the bot prioritize Protector (red) battle when it has a choice beetween 2 battles.  
 `preferfighter`: (`False` by default)
-Set it to `True` will make the bot prioritize Fighter (green) battle when it has a choice beetween 2 battles.
-
+Set it to `True` will make the bot prioritize Fighter (green) battle when it has a choice beetween 2 battles.  
 `prefercaster`: (`False` by default)
 Set it to `True` will make the bot prioritize Caster (blue) battle when it has a choice beetween 2 battles.
 
@@ -54,7 +52,7 @@ Set it to `True` will make the bot prioritize Fighter (green) Boon when it has a
 `preferboonprotector`: (`False` by default)  
 Set it to `True` will make the bot prioritize Protector (red) Boon when it has a choice beetween 2 battles.   
 
-`notificationURL`: use the URL you want to notify when the bot stops. For example, use [ifttt](https://ifttt.com/) to create the webhook notification. 
+`notificationURL`: use the URL you want to notify when the bot stops. For example, use [ifttt](https://ifttt.com/) to create the webhook notification.  
 When the bot stops it will send the POST HTTP request to the webhook URL with the message body.
 
 # log.config
@@ -62,9 +60,9 @@ When the bot stops it will send the POST HTTP request to the webhook URL with th
 MFB uses `<GameDir>/Logs/Zone.log` file (filled by Hearthstone during battle) to find your mercenaries on board.
 
 Let's open or create log.config file with the correct info. Its default location is:
-* Win 7-10 / WINE: ```USER\AppData\Local\Blizzard\Hearthstone\```  (Paste ```%LocalAppData%/Blizzard/Hearthstone``` in the run dialog - Win+R to open)
-* Win XP / WINE: ```USER\Local Settings\Application Data\Blizzard\Hearthstone\```
-* Mac: ```~/Library/Preferences/Blizzard/Hearthstone/```
+* Win 7-10 / WINE: `USER\AppData\Local\Blizzard\Hearthstone\`  (Paste `%LocalAppData%/Blizzard/Hearthstone` in the run dialog - Win+R to open)
+* Win XP / WINE: `USER\Local Settings\Application Data\Blizzard\Hearthstone\`
+* Mac: `~/Library/Preferences/Blizzard/Hearthstone/`
 
 To be filled, you need to add these lines in your *log.config* and restart Hearthstone : 
 ```
@@ -296,7 +294,9 @@ _handselection=Lord Jaraxxus+Zar'jira, the Sea Witch+Maestra
 Add a new section with the boss'name between `[` and `]`.  
 Find an example (not the best) below - you can add it in combo.ini :  
 ```
-[Air Elemental]
-_handselection=Chromie
-Murloc Holmes=1
+# CLiiuzESEU5ldGhlcnNwaXRlIEZyb3N0GAEiSgoJCCYQjgEYUiABCgsI+wEQiwIYugMgAQoKCGEQkgEYzgEgAAoLCPkBEIQCGLADIAAKCghjEJUBGNQBIAAKCwiVARDgARiMAiAAKJsB
+[Netherspite]
+_handselection=Balinda Stonehearth+Lokholar the Ice Lord+Jaina Proudmoore
+Balinda Stonehearth=1,3:chooseone=1
+Jaina Proudmoore=2
 ```
