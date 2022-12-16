@@ -20,27 +20,28 @@ You need to have **only one** `location`, `level`, `mode`, ...
 
 `MouseSpeed` : you can change the mouse speed. Don't put a low value like ```0```
 
-`location` : use the name of the Travel point (```Barrens```, ```Felwood```, ```Blackrock```, ...)
+`location` : use the name of the Travel point (```Barrens```, ```Felwood```, ```Blackrock```, ...)  
+`mode` : `Normal` or `Heroic`  
+`level` : put the level you want to start in the selected Bounty.  
+When there is several levels with the same difficulty level (like `30`), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : `30b` or `30c` etc...
 
-`mode` : `Normal` or `Heroic`
+`GameDir` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle.  
+For Windows users, it should be something like this `C:\Program Files (x86)\Hearthstone`
 
-`level` : put the level you want to start in the selected Bounty. When there is several levels with the same difficulty level (like `30`), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : `30b` or `30c` etc...
+`WaitForEXP` : the bot will wait "WaitForEXP" seconds during a battle.  
+The battle will take longer (if not `0`) and will give your more XP for the Hearthstone reward track
 
-`GameDir` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle. For Windows users, it should be something like this `C:\Program Files (x86)\Hearthstone`
-
-`WaitForEXP` : the bot will wait "WaitForEXP" seconds during a battle. The battle will take longer (if not `0`) and will give your more XP for the Hearthstone reward track
-
-`quitBeforeBossFight`:  (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
+`quitBeforeBossFight`:  (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together)  
 Set it to `True` if you want to quit the bounty just before the final boss. When you always select the same level bounty, there is a good chance that it doesn't bring you coins that you will use (because your mercenaries are already maxed). Sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specific mercenary.
 
 `stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
 Set it to `True` if you want the bot to stop before the final boss (so, you can do it yourself for example). 
 
-`preferprotector`: (`False` by default)
+`preferprotector`: (`False` by default)  
 Set it to `True` will make the bot prioritize Protector (red) battle when it has a choice beetween 2 battles.  
-`preferfighter`: (`False` by default)
+`preferfighter`: (`False` by default)  
 Set it to `True` will make the bot prioritize Fighter (green) battle when it has a choice beetween 2 battles.  
-`prefercaster`: (`False` by default)
+`prefercaster`: (`False` by default)  
 Set it to `True` will make the bot prioritize Caster (blue) battle when it has a choice beetween 2 battles.
 
 `preferelite`: (`False` by default)  
@@ -232,19 +233,14 @@ Boggy=0
 ```
 </details>
 
-This file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).
-
+This file is used to configure mercenaries' attacks. You need to edit it (with notepad for example).  
 `#` is used to disable a line. Delete `#` at the beginning of a line to enable the mercenary.
 
-Each battle round is seperated by a `,`.
-
-`1` means "use the first ability"
-
-`2` means "use the second ability"
-
-`3` means "use the third ability"
-
-`0` means "don't attack"
+Each battle round is seperated by a `,`.  
+`1` means "use the first ability"  
+`2` means "use the second ability"  
+`3` means "use the third ability"  
+`0` means "don't attack"  
 
 At the end of the line, the bot will go back at the beginning ("first round" ability then "second", ...).
 
@@ -278,8 +274,8 @@ On fourth turn, the bot start from the beginning (start of the line), so Balinda
 Example of mercenaries supporting it : `Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus`
 
 ## Select Mercenaries to put on board
-By default, the bit click on "fight" battle and Hearthstone takes the first, second and third card (on the left) to put on board.  
-You should use this feature to create your mercenaries group.  
+By default, the bot click on "fight" battle and Hearthstone takes the first, second and third cards (on the left) to put on board.  
+You should remember this feature when you create your mercenaries group.  
 
 If you want to select other Mercenaries to put on board, use `_handselection=`.  
 The Mercenaries are separated by `+` (because some Mercenaries have a `,` in their names).  
@@ -287,12 +283,12 @@ The Mercenaries are separated by `+` (because some Mercenaries have a `,` in the
 This feature is useful to have a default group to start the bounty (using 1st, 2nd and 3rd cards) and select another group (3 other mercenaries) for the Boss Battle.
 Example:
 ```
-_handselection=Lord Jaraxxus+Zar'jira, the Sea Witch+Maestra
+_handselection=Balinda Stonehearth+Baron Geddon+Ragnaros
 ```
 
 ## Set combo to fight a Boss
 Add a new section with the boss'name between `[` and `]`.  
-Find an example (not the best) below - you can add it in combo.ini :  
+Find an example below (you can copy/paste it in combo.ini) :  
 ```
 # CLiiuzESEU5ldGhlcnNwaXRlIEZyb3N0GAEiSgoJCCYQjgEYUiABCgsI+wEQiwIYugMgAQoKCGEQkgEYzgEgAAoLCPkBEIQCGLADIAAKCghjEJUBGNQBIAAKCwiVARDgARiMAiAAKJsB
 [Netherspite]
