@@ -273,8 +273,8 @@ On fourth turn, the bot start from the beginning (start of the line), so Balinda
 Example of mercenaries supporting it : `Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus`
 
 ## Select Mercenaries to put on board
-By default, the bot click on "fight" battle and Hearthstone takes the first, second and third cards (on the left) to put on board.  
-You should remember this feature when you create your mercenaries group.  
+By default, the bot clicks on "fight" battle and Hearthstone takes the first, second and third cards (on the left) to put on board.  
+You should have this feature in mind when you create your mercenaries group.  
 
 If you want to select other Mercenaries to put on board, use `_handselection=`.  
 The Mercenaries are separated by `+` (because some Mercenaries have a `,` in their names).  
