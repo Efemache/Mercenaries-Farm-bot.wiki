@@ -45,6 +45,15 @@ Set it to `True` will make the bot prioritize Fighter (green) battle when it has
 `prefercaster`: (`False` by default)
 Set it to `True` will make the bot prioritize Caster (blue) battle when it has a choice beetween 2 battles.
 
+`preferelite`: (`False` by default)  
+Set it to `True` will make the bot prioritize Elite battle when it has a choice beetween 2 battles.   
+`preferbooncaster`: (`False` by default)  
+Set it to `True` will make the bot prioritize Caster (blue) Boon when it has a choice beetween 2 battles.   
+`preferboonfighter`: (`False` by default)  
+Set it to `True` will make the bot prioritize Fighter (green) Boon when it has a choice beetween 2 battles.   
+`preferboonprotector`: (`False` by default)  
+Set it to `True` will make the bot prioritize Protector (red) Boon when it has a choice beetween 2 battles.   
+
 `notificationURL`: use the URL you want to notify when the bot stops. For example, use [ifttt](https://ifttt.com/) to create the webhook notification. 
 When the bot stops it will send the POST HTTP request to the webhook URL with the message body.
 
@@ -269,3 +278,25 @@ On third turn , Balinda will use the second (`2`) ability (`,` is the separator)
 On fourth turn, the bot start from the beginning (start of the line), so Balinda will use the first (`1`) ability
 
 Example of mercenaries supporting it : `Balinda, Cho, Long'Xin, Malfurion, Murky, Rexxar, Scabbs, Kazakus`
+
+## Select Mercenaries to put on board
+By default, the bit click on "fight" battle and Hearthstone takes the first, second and third card (on the left) to put on board.  
+You should use this feature to create your mercenaries group.  
+
+If you want to select other Mercenaries to put on board, use `_handselection=`.  
+The Mercenaries are separated by `+` (because some Mercenaries have a `,` in their names).  
+
+This feature is useful to have a default group to start the bounty (using 1st, 2nd and 3rd cards) and select another group (3 other mercenaries) for the Boss Battle.
+Example:
+```
+_handselection=Lord Jaraxxus+Zar'jira, the Sea Witch+Maestra
+```
+
+## Set combo to fight a Boss
+Add a new section with the boss'name between `[` and `]`.  
+Find an example (not the best) below - you can add it in combo.ini :  
+```
+[Air Elemental]
+_handselection=Chromie
+Murloc Holmes=1
+```
