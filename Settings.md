@@ -6,8 +6,7 @@ Copy or move `conf/user/settings.sample.ini` to `conf/user/settings.ini` (just d
 ⚠️ Set, at least, `GameDir` to your Heartstone installation directory.
 
 ## usage
-`#` is used to disable a line. Delete `#` at the beginning of a line to enable the option.
-
+`#` is used to disable a line. Delete `#` at the beginning of a line to enable the option.  
 You need to have **only one** `location`, `level`, `mode`, ...
 
 
@@ -23,7 +22,7 @@ You need to have **only one** `location`, `level`, `mode`, ...
 `location` : use the name of the Travel point (```Barrens```, ```Felwood```, ```Blackrock```, ...)  
 `mode` : `Normal` or `Heroic`  
 `level` : put the level you want to start in the selected Bounty.  
-When there is several levels with the same difficulty level (like `30`), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : `30b` or `30c` etc...
+When there are several levels with the same difficulty level (like `30`), you can check in the "file/1920x1080/levels" directory to find the right image for your level and use its name as a level like : `30b` or `30c` etc...
 
 `GameDir` : (⚠️ Mandatory) set your Hearthstone installation directory because the bot will check for a logfile in Heartstone\Logs directory to find which mercenaries are on your board during a battle.  
 For Windows users, it should be something like this `C:\Program Files (x86)\Hearthstone`
@@ -34,7 +33,7 @@ The battle will take longer (if not `0`) and will give your more XP for the Hear
 `quitBeforeBossFight`:  (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together)  
 Set it to `True` if you want to quit the bounty just before the final boss. When you always select the same level bounty, there is a good chance that it doesn't bring you coins that you will use (because your mercenaries are already maxed). Sometimes you prefer to quit the bounty because your coins rewards will be random and not for a specific mercenary.
 
-`stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together) 
+`stopAtBossFight`: (`False` by default) (⚠️ don't set `stopAtBossFight` and `quitBeforeBossFight` to `True` together)  
 Set it to `True` if you want the bot to stop before the final boss (so, you can do it yourself for example). 
 
 `preferprotector`: (`False` by default)  
