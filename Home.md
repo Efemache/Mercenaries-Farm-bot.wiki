@@ -57,7 +57,7 @@ I won't work on something to beat other (real) players.
 - campfire : ~~configure the bot to do tasks in campfire (heroes coins/equipements reward)~~ ✓
 - encounter : ~~prioritize to look for [Mysterious Stranger](https://cdn.hearthstonetopdecks.com/wp-content/uploads/2021/10/featured-mercenaries-mysterious-stranger.jpg)~~ ✓
 - encounter : ~~avoid "legendary" battle because, most of the time, the bot will lose some mercenaries~~ ✓ (since july 23, 2022)
-- encounter : avoid "upgrades" (sometimes it helps the final Boss)
+- encounter : ~~avoid "upgrades" (sometimes it helps the final Boss)~~  ✓ 
 - battle : detect & attack taunt
 - battle : ~~detect Mercenaries on board (actually it doesn't, it does it only for three and it's like hard coded. A lot of code are necessary to change it)~~ ✓
 - battle : ~~better attacks selection (try to support all heroes) (need to use conf files, for each hero, instead of hard code)~~ ✓
