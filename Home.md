@@ -24,7 +24,8 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to 
 
 * groups creation
 
-Why ? I don't have time to test it and I think it's easier for users to create a group in Hearthstone than to modify a setting.ini to put some heroes number AND this feature takes time to maintain ... so require time for no added value (to users).
+Why ? I don't have time to test it and I think it's easier for users to create a group in Hearthstone than to modify a setting.ini to put some heroes number AND this feature takes time to maintain ... so require time for no added value (to users).  
+(and the Tavern - to manage your groups - is often bugged. It could be a nightmare to try to manage anything in here)
 
 ## Any help is welcome and needed. There is a lot of things to do
 
