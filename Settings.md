@@ -260,6 +260,13 @@ Deathwing :
 
 Leeroy Jenkins is "disabled" (or "not configured") by user so the bot will use its first ability every time if it is not configured in MFB (conf/system/combo.ini).
 
+## Target a friendly Mercenary/Minion selected by name
+For abilities which can target an ally (find them in `attacks.json` with the "friend" tag), you can select the minion to target with the `name=` in combo.ini. Find an example below:  
+```
+Lady Anacondra=2:name=Nightmare Viper
+```
+
+
 ## Choose One ability
 To choose the card after a "Choose One" ability, use `:chooseone=2` to select the second card. Here, find an example: 
 ```
