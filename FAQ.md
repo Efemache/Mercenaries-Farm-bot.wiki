@@ -47,12 +47,24 @@ Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/w
 
 ## the mouse pointer doesn't move at all (Windows)
 Not an ideal solution but try to start the .bat as Admin (it works for some users).  
-If it throws an error like `requirement_win.txt file or directory not found`, read the [Start as Admin](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin) section.
+If it throws an error like [`requirement_win.txt file or directory not found`](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#no-such-file-or-directory), read the [Start as Admin](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin) section.
+
+## No such file or directory
+```
+C:\Windows\system32>py -3.10 m pip install -r requirements_win.txt
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements_win.txt'
+
+C:\Windows\system32>py -3.10 main.py
+C:\Users\user\AppData\Local\Programs\Python\Python310\python.exe: can't open file 'C:\Windows\system32\main.py': [Errno 2] No such file or directory
+```
+You probably started the bot as Admin. Try to start it as a regular user.  
+If it doesn't work as regular user, read the section to [https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin](start it as Admin)
 
 ## Start as Admin
 [Start CMD as admin](https://grok.lsu.edu/article.aspx?articleid=18026&printable=y).  
-If you installed MFB in "C:", type `C:` (or use the correct letter) in the Command Prompt. If you're in "C:\WINDOWS\system32", type `cd ..\..`  
-Go to MFB directory typing `cd \my\path\to\Mercenaries-Farm-Bot\` (replace *\my\path\to\Mercenaries-Farm-Bot\* with your directory)  
+If you installed MFB in "C:", type `C:` (or use the correct letter) in the Command Prompt.  
+If you're in "C:\WINDOWS\system32", type `cd ..\..`  
+Go to MFB directory typing `cd \my\path\to\Mercenaries-Farm-Bot\` (replace **\\my\\path\\to\\Mercenaries-Farm-Bot\\** with your directory)  
 Start the .bat
 
 ## the bot doesn't click on "mercenary" menu (or on "Play" button or on bounty or level or ...)
@@ -65,16 +77,6 @@ If there is too much differences, the bot won't find where to click. That's why 
 
 or
 - Hearthstone in windowed mode, with a higher screen/monitor resolution (>HS_width x >HS_height)
-
-## No such file or directory
-```
-C:\Windows\system32>py -3.10 m pip install -r requirements_win.txt
-ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements_win.txt'
-
-C:\Windows\system32>py -3.10 main.py
-C:\Users\user\AppData\Local\Programs\Python\Python310\python.exe: can't open file 'C:\Windows\system32\main.py': [Errno 2] No such file or directory
-```
-You probably started the bot as Admin. Try to start it as a regular user.
 
 # During Battle
 ## Mercenaries don't attack
