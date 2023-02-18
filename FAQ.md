@@ -47,7 +47,7 @@ Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/w
 
 ## the mouse pointer doesn't move at all (Windows)
 Not an ideal solution but try to start the .bat as Admin (it works for some users).  
-If you obtain an error like `requirement_win.txt file or directory not found`, read the [Start as Admin](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin) section.
+If it throws an error like `requirement_win.txt file or directory not found`, read the [Start as Admin](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin) section.
 
 ## Start as Admin
 [Start CMD as admin](https://grok.lsu.edu/article.aspx?articleid=18026&printable=y).  
