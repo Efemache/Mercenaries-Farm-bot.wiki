@@ -46,8 +46,14 @@ Read the [settings wiki page](https://github.com/Efemache/Mercenaries-Farm-bot/w
 
 
 ## the mouse pointer doesn't move at all (Windows)
-Not an ideal solution but try to start the .bat as Admin (it works for some users).
+Not an ideal solution but try to start the .bat as Admin (it works for some users).  
+If you obtain an error like `requirement_win.txt file or directory not found`, read the (Start as Admin)[https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#Start%20as%20Admin] section.
 
+## Start as Admin
+(Start CMD as admin)[https://grok.lsu.edu/article.aspx?articleid=18026&printable=y].  
+If you installed MFB in "C:", type `C:` in the Command Prompt. If you're in "C:\WINDOWS\system32", type `cd ..\..`.  
+Go to MFB directory typing `cd \my\path\to\Mercenaries-Farm-Bot\` (replace **\my\path\to\Mercenaries-Farm-Bot\** with your directory)  
+Start the .bat
 
 ## the bot doesn't click on "mercenary" menu (or on "Play" button or on bounty or level or ...)
 Only English lang (in Hearthstone) and 16:9 resolution are supported.
