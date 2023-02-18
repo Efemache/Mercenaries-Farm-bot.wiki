@@ -64,7 +64,7 @@ If it doesn't work as regular user, read the section to [start it as Admin](http
 [Start CMD as admin](https://grok.lsu.edu/article.aspx?articleid=18026&printable=y).  
 In the Command Prompt: type `C:` if you installed MFB in "C:" (or use the correct drive letter if you installed it somewhere else)  
 If you're in "C:\WINDOWS\system32", type `cd ..\..`  
-**You need to be at the root of your drive** ("C:" or "D:" or "E:" ...)
+*You need to be at the root of your drive ("C:" or "D:" or "E:" ...)*  
 Go to MFB directory typing `cd \my\path\to\Mercenaries-Farm-Bot\` (replace **\\my\\path\\to\\Mercenaries-Farm-Bot\\** with your directory)  
 Start the .bat
 
