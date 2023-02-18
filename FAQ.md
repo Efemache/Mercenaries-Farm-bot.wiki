@@ -58,7 +58,7 @@ C:\Windows\system32>py -3.10 main.py
 C:\Users\user\AppData\Local\Programs\Python\Python310\python.exe: can't open file 'C:\Windows\system32\main.py': [Errno 2] No such file or directory
 ```
 You probably started the bot as Admin. Try to start it as a regular user.  
-If it doesn't work as regular user, read the section to [https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin](start it as Admin)
+If it doesn't work as regular user, read the section to [start it as Admin](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ#start-as-admin)
 
 ## Start as Admin
 [Start CMD as admin](https://grok.lsu.edu/article.aspx?articleid=18026&printable=y).  
