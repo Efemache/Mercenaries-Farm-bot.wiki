@@ -16,7 +16,7 @@ The file has to be similar to `files/1920x1080/buttons/group_name.png`
 
 # Starting the bot
 ## SetForegroundWindow error
-There is another foregroung window from another process (like Window Menu lanched with the "windows" key on keyboard).
+There is another foregroung window from another process (like Window Menu launched with the "windows" key on keyboard).
 
 ## cp949 error
 You're probably using a Korean Windows. Look at the solution in the issue [#154](https://github.com/Efemache/Mercenaries-Farm-bot/issues/154#issuecomment-1310417583) to solve this.
@@ -51,7 +51,7 @@ If you obtain an error like `requirement_win.txt file or directory not found`, r
 
 ## Start as Admin
 [Start CMD as admin](https://grok.lsu.edu/article.aspx?articleid=18026&printable=y).  
-If you installed MFB in "C:", type `C:` in the Command Prompt. If you're in "C:\WINDOWS\system32", type `cd ..\..`.  
+If you installed MFB in "C:", type `C:` (or use the correct letter) in the Command Prompt. If you're in "C:\WINDOWS\system32", type `cd ..\..`  
 Go to MFB directory typing `cd \my\path\to\Mercenaries-Farm-Bot\` (replace *\my\path\to\Mercenaries-Farm-Bot\* with your directory)  
 Start the .bat
 
