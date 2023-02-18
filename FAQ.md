@@ -66,7 +66,7 @@ In the Command Prompt: type `C:` if you installed MFB in "C:" (or use the correc
 If you're in "C:\WINDOWS\system32", type `cd ..\..`  
 *You need to be at the root of your drive ("C:" or "D:" or "E:" ...)*  
 Go to MFB directory typing `cd \my\path\to\Mercenaries-Farm-Bot\` (replace **\\my\\path\\to\\Mercenaries-Farm-Bot\\** with your directory)  
-Start the .bat
+Start the .bat from there (in the Command Prompt)
 
 ## the bot doesn't click on "mercenary" menu (or on "Play" button or on bounty or level or ...)
 Only English lang (in Hearthstone) and 16:9 resolution are supported.
