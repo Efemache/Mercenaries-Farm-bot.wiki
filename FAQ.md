@@ -15,6 +15,8 @@ Create your own screenshot (in-game, on "Choose a Party" screen) and put it in M
 The file has to be similar to `files/1920x1080/buttons/group_name.png`
 
 # Starting the bot
+## SetForegroundWindow error
+There is another foregroung window from another process (like Window Menu lanched with the "windows" key on keyboard).
 
 ## cp949 error
 You're probably using a Korean Windows. Look at the solution in the issue [#154](https://github.com/Efemache/Mercenaries-Farm-bot/issues/154#issuecomment-1310417583) to solve this.
