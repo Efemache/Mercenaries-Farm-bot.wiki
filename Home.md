@@ -10,9 +10,9 @@ Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ) befor
 
 ## New bot/code
 
-Use a [tagged version](https://github.com/Efemache/Mercenaries-Farm-bot/tags) if you're not interested in new feature and only want a version working with the last Hearthstone patch.  
-Use branch [main](https://github.com/Efemache/Mercenaries-Farm-bot) daily if you want last well tested version (with bugfix and some new features)  
-Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) to tests some bugfix, new features, ... but this branch can break sometimes (as we dev here).
+Use the [supporters version](https://github.com/Efemache/Mercenaries-Farm-bot#free--tip-2-ways-starting-2022-11-07) if you want the last feature, support and bufixes.
+Use branch [main](https://github.com/Efemache/Mercenaries-Farm-bot) daily if you want last well tested version opened to the HS community.
+Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) if you want to send a PR.
 
 ## The bot is not ready for every pc but it works with limited support
 
