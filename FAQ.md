@@ -96,9 +96,14 @@ To solve this problem, 2 solutions:
 
 # Features
 ## Stop / Pause MFB
-Windows: you can alt+tab and then quickly ctrl+pause/break or ctrl+c to stop it
+[**For Supporters**](https://ko-fi.com/mercenariesfarm/posts), you can put the mouse in a corner of the screen.  
+Next time the bot will try to move the mouse, it will be paused. You'll easily how-to resume :)
 
-Linux: ctrl+z to pause (use `%1` to resume) or ctrl+c to stop it
+OR  
+
+**Windows**: you can alt+tab and then quickly ctrl+pause/break or ctrl+c to stop it
+
+**Linux**: ctrl+z to pause (use `%1` to resume) or ctrl+c to stop it
 ## Season Pass / Reward Track
 Yes, this feature is already available; the bot can wait to maximize XP earning.
 
