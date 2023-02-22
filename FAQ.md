@@ -97,7 +97,7 @@ To solve this problem, 2 solutions:
 # Features
 ## Stop / Pause MFB
 [**For Supporters**](https://ko-fi.com/mercenariesfarm/posts), you can put the mouse in a corner of the screen.  
-Next time the bot will try to move the mouse, it will be paused. You'll easily how-to resume :)
+Next time the bot will try to move the mouse, it will be paused. You'll easily see how-to resume :)
 
 OR  
 
