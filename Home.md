@@ -1,5 +1,8 @@
 # Welcome to -= Hearthstone Mercenaries Farm bot =- Wiki
 
+/!\ 2023 June - This bot is no longer maintain and shouldn't work with the last HS updates
+
+
 ## News
 
 Find information about new features [on twitter](https://twitter.com/MercenariesFarm)
