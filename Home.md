@@ -5,17 +5,16 @@
 
 ## News
 
-Find information about new features [on twitter](https://twitter.com/MercenariesFarm)
+No more news
 
 ## Frequently Asked Question
 
-Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/wiki/FAQ) before posting any question.
+Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/tree/main/doc/FAQ.md) before posting any question.
 
 ## New bot/code
 
-Use the [supporters version](https://github.com/Efemache/Mercenaries-Farm-bot#free--tip-2-ways-starting-2022-11-07) if you want the last feature, support and bufixes.  
-Use branch [main](https://github.com/Efemache/Mercenaries-Farm-bot) daily if you want last well tested version opened to the HS community.  
-Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) if you want to send a PR.
+Use [main](https://github.com/Efemache/Mercenaries-Farm-bot) branch.  
+
 
 ## The bot is not ready for every pc but it works with limited support
 
@@ -25,18 +24,13 @@ Use branch [dev](https://github.com/Efemache/Mercenaries-Farm-bot/tree/dev2) if 
 
 ## What I stopped to support
 
+* The bot (MFB)
+
 * groups creation
 
 Why ? I don't have time to test it and I think it's easier for users to create a group in Hearthstone than to modify a setting.ini to put some heroes number AND this feature takes time to maintain ... so require time for no added value (to users).  
 (and the Tavern - to manage your groups - is often bugged. It could be a nightmare to try to manage anything in here)
 
-## Any help is welcome and needed. There is a lot of things to do
-
-* tests (start bot with hearthstone and fill issues),
-* code
-
-
-Feel free to help !
 
 ## What I won't support
 
