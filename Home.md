@@ -5,10 +5,10 @@
 
 ## Frequently Asked Question
 
-Check the [FAQ](https://github.com/Efemache/Mercenaries-Farm-bot/tree/main/doc/FAQ.md) before posting any question.
+Check the FAQ [here](https://github.com/Efemache/Mercenaries-Farm-bot/tree/main/doc/FAQ.md).
 
 
-## What it won't support
+## What won't be supported
 
 * PvP
 
